@@ -1,51 +1,87 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T07:42:08.355Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T07:42:14.294Z",
   "items": [
     {
       "source": "DR Indland",
-      "title_da": "Politiet vil kappe LTF's hoved af",
-      "title_en": "The police want to cut off LTF's head.",
-      "summary_da": "Det er is?r p? ?konomien, at politiet vil skrue op for indsatsen mod Loyal to Familia.",
-      "summary_en": "It is especially on the economy that the police will step up their efforts against Loyal to Familia.",
-      "link": "https://www.dr.dk/nyheder/indland/politiet-vil-kappe-ltf-s-hoved-af",
-      "pubDate": "Sat, 28 Nov 2026 06:44:00 GMT"
+      "title_da": "November b?d p? h?jeste elpris siden 2022",
+      "title_en": "November saw the highest electricity price since 2022",
+      "summary_da": "Vindstille gr?vejrsdage og lave temperaturer har bidraget til dyrere el, lyder det.",
+      "summary_en": "It is said that calm, gray weather days and low temperatures have contributed to more expensive electricity.",
+      "link": "https://www.dr.dk/nyheder/indland/november-boed-paa-hoejeste-elpris-siden-2022",
+      "pubDate": "Sun, 29 Nov 2026 07:23:52 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Johns h?ns f?r vaccinespray: 'Ellers skal jeg aflive dyrene'",
-      "title_en": "John's chickens get vaccine spray: 'Otherwise I'll have to kill the animals'",
+      "title_da": "Maria har lavet tre underretninger p? sin egen s?n: 'Han fort?ller os, at han gerne vil d?'",
+      "title_en": "Maria has made three reports on her own son: 'He tells us he wants to die'",
+      "summary_da": "If?lge flere organisationer er mange for?ldre s? desperate efter hj?lp til deres b?rn i mistrivsel, at de laver underretninger til kommunen p? deres egne b?rn.",
+      "summary_en": "According to several organizations, many parents are so desperate for help for their children who are in distress that they report their own children to the municipality.",
+      "link": "https://www.dr.dk/nyheder/indland/maria-har-lavet-tre-underretninger-paa-sin-egen-soen-han-fortaeller-os-han-gerne-vil-doe",
+      "pubDate": "Sun, 29 Nov 2026 07:03:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Det er 'k?mpestort', mener forskeren selv: Udsk?ldte datacentre kan potentielt fange mere CO2, end hele Danmark udleder",
+      "title_en": "It's 'huge', says the researcher himself: Maligned data centers can potentially capture more CO2 than all of Denmark emits",
+      "summary_da": "Datacentrenes enorme energiforbrug udfordrer den gr?nne omstilling. Og dog, lyder det nu. M?ske kan det vendes til en vigtig klima-l?sning.",
+      "summary_en": "The enormous energy consumption of data centers challenges the green transition. And yet, it is now said. Perhaps it can be turned into an important climate solution.",
+      "link": "https://www.dr.dk/nyheder/indland/det-er-kaempestort-mener-forskeren-selv-udskaeldte-datacentre-kan-potentielt-fange-mere-co2-end",
+      "pubDate": "Sun, 29 Nov 2026 05:20:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Pr?sident efter syv ?r med Rusland som nabo: Ordet ?hybridkrig? er for uskyldigt til at beskrive det, som Putin g?r mod os",
+      "title_en": "President after seven years with Russia as a neighbor: The word 'hybrid war' is too innocent to describe what Putin is doing to us",
+      "summary_da": "Nye oplysninger viser, at Ruslands hybride aktivitet er blevet mere voldsom og destruktiv",
+      "summary_en": "New information shows that Russia's hybrid activity has become more violent and destructive",
+      "link": "https://www.dr.dk/nyheder/udland/praesident-efter-syv-aar-med-rusland-som-nabo-ordet-hybridkrig-er-uskyldigt-til-beskrive-det-som",
+      "pubDate": "Sat, 28 Nov 2026 19:29:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "'Sker overraskende meget': Unge f?r tilbudt stoffer i byen",
+      "title_en": "'Happening surprisingly often': Young people are offered drugs in the city",
       "summary_da": "",
       "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/johns-hoens-faar-vaccinespray-ellers-skal-jeg-aflive-dyrene",
-      "pubDate": "Sat, 28 Nov 2026 06:32:00 GMT"
+      "link": "https://www.dr.dk/nyheder/indland/reels/sker-overraskende-meget-unge-faar-tilbudt-stoffer-i-byen",
+      "pubDate": "Sat, 28 Nov 2026 19:18:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Tonsvis af affald stilles foran genbrugsbutikkerne: Regningen l?ber op i millioner",
-      "title_en": "Tons of waste are placed in front of recycling stores: The bill runs into millions",
-      "summary_da": "If?lge ministerie vil det v?re i strid med EU-regler, hvis genbrugsbutikkerne ikke betalte for at komme af affaldet.",
-      "summary_en": "According to the ministry, it would be in violation of EU regulations if the second-hand shops did not pay to get rid of the waste.",
-      "link": "https://www.dr.dk/nyheder/indland/tonsvis-af-affald-stilles-foran-genbrugsbutikkerne-regningen-loeber-op-i-millioner",
-      "pubDate": "Sat, 28 Nov 2026 05:45:00 GMT"
+      "title_da": "TDC og billetudbyder ogs? ramt af datal?k hos teleudbyder",
+      "title_en": "TDC and ticket provider also hit by data leak at telecom provider",
+      "summary_da": "Flere teleselskaber og billetudbyder ramt af sikkerhedsbrud, der blev konstateret i aftes.",
+      "summary_en": "Several telecommunications companies and ticket providers were hit by security breaches that were discovered last night.",
+      "link": "https://www.dr.dk/nyheder/indland/tdc-og-billetudbyder-ogsaa-ramt-af-datalaek-hos-teleudbyder",
+      "pubDate": "Sat, 28 Nov 2026 18:26:53 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Kan DR-journalist snige sig med p? Danmarks vildeste selfie?",
-      "title_en": "Can a DR journalist sneak in on Denmark's wildest selfie?",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/kan-dr-journalist-snige-sig-med-paa-danmarks-vildeste-selfie",
-      "pubDate": "Sat, 28 Nov 2026 05:30:00 GMT"
+      "title_da": "Unesco-klinter skal lokke flere unge p? museum",
+      "title_en": "UNESCO cliffs to attract more young people to museums",
+      "summary_da": "Verdensber?mte fossiler p? Mors og Fur skal give unge mere lyst til at bes?ge naturhistoriske museer.",
+      "summary_en": "World-famous fossils at Mors and Fur should make young people more interested in visiting natural history museums.",
+      "link": "https://www.dr.dk/nyheder/indland/unesco-klinter-skal-lokke-flere-unge-paa-museum",
+      "pubDate": "Sat, 28 Nov 2026 15:02:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Ny analyse: Det er fortsat i byen og ikke p? Snapchat, unge prim?rt tilbydes stoffer",
-      "title_en": "New analysis: It's still in the city and not on Snapchat, young people are primarily offered drugs",
-      "summary_da": "Justitsministeren mener ikke, at man fra politisk side har fokuseret for meget p? salg af stoffer p? online platforme.",
-      "summary_en": "The Minister of Justice does not believe that the political side has focused too much on the sale of drugs on online platforms.",
-      "link": "https://www.dr.dk/nyheder/indland/ny-analyse-det-er-fortsat-i-byen-og-ikke-paa-snapchat-unge-primaert-tilbydes-stoffer",
-      "pubDate": "Sat, 28 Nov 2026 05:00:00 GMT"
+      "title_da": "Mathilde er ny i Hjemmev?rnet: ?Det handler ikke kun om at dirigere trafik?",
+      "title_en": "Mathilde is new to the Home Guard: 'It's not just about directing traffic'",
+      "summary_da": "De frivillige str?mmer til Hjemmev?rnet. Folk vil gerne g?re en forskel, siger rekrutteringschef.",
+      "summary_en": "Volunteers are flocking to the Home Guard. People want to make a difference, says the recruitment manager.",
+      "link": "https://www.dr.dk/nyheder/indland/mathilde-er-ny-i-hjemmevaernet-det-handler-ikke-kun-om-dirigere-trafik",
+      "pubDate": "Sat, 28 Nov 2026 14:32:00 GMT"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Ekspertindsigt: De vil have vores h?nder. Vil de have os?",
+      "title_en": "Expert Insights: They want our hands. Do they want us?",
+      "summary_da": "Forfatteren: Marianne Danling er en dansk interkulturel kommunikationsekspert, der har boet i Berlin i over 31 ?r. Med en baggrund i kulturstudier og tre ?rtiers erfaring med at arbejde med ledere og organisationer i hele Europa, bringer hun b?de personlige og professionelle perspektiver ind i samtalen. Dette er min sidste klumme for The Copenhagen Post, [?]",
+      "summary_en": "The author: Marianne Danling is a Danish intercultural communication expert who has called Berlin home for over 31 years. With a background in Cultural Studies and three decades of experience working with leaders and organisations across Europe, she brings both personal and professional perspectives to the conversation. This is my last column for The Copenhagen Post, [?]",
+      "link": "https://cphpost.dk/2026-11-28/opinion/they-want-our-hands-do-they-want-us/",
+      "pubDate": "Sat, 28 Nov 2026 07:48:00 +0000"
     },
     {
       "source": "The Copenhagen Post",
@@ -102,33 +138,6 @@
       "pubDate": "Sat, 28 Nov 2026 04:58:00 +0000"
     },
     {
-      "source": "DR Indland",
-      "title_da": "F?r sin d?d fortalte J?rn Hjorting DR, hvad han h?ber at blive husket for",
-      "title_en": "Before his death, J?rn Hjorting told DR what he hopes to be remembered for.",
-      "summary_da": "F?r sin d?d fortalte J?rn Hjorting DR, hvad han vil huskes for, og hvad han t?nker om d?den.",
-      "summary_en": "Before his death, J?rn Hjorting told DR what he wants to be remembered for and what he thinks about death.",
-      "link": "https://www.dr.dk/nyheder/indland/foer-sin-doed-fortalte-joern-hjorting-dr-hvad-han-haaber-blive-husket",
-      "pubDate": "Fri, 27 Nov 2026 20:36:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Hvert femte barn vil forbyde samlekort i skolen og SFO'en",
-      "title_en": "Every fifth child wants to ban trading cards in school and after-school care",
-      "summary_da": "Flere skoler rundt omkring i landet har allerede forbudt samlekortene, efter de har skabt konflikter.",
-      "summary_en": "Several schools around the country have already banned the trading cards after they caused conflicts.",
-      "link": "https://www.dr.dk/nyheder/indland/hvert-femte-barn-vil-forbyde-samlekort-i-skolen-og-sfo-en",
-      "pubDate": "Fri, 27 Nov 2026 20:10:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Lukker webshop p? Black Friday: 'Vil forhindre fejlk?b'",
-      "title_en": "Closes webshop on Black Friday: 'Wants to prevent wrong purchases'",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/lukker-webshop-paa-black-friday-vil-forhindre-fejlkoeb",
-      "pubDate": "Fri, 27 Nov 2026 19:45:00 GMT"
-    },
-    {
       "source": "The Copenhagen Post",
       "title_da": "Revision viser skattefejl for de fleste indholdsskabere",
       "title_en": "Audit shows tax errors for most content creators",
@@ -136,15 +145,6 @@
       "summary_en": "Most social media content creators in Denmark make mistakes when they report their earnings to the government, according to Skattestyrelsen, the Danish Tax Agency, which is the national public authority responsible for assessing and collecting taxes in Denmark. More than 600 audits carried out...",
       "link": "https://cphpost.dk/2026-11-27/news/round-up/audit-shows-tax-errors-for-most-content-creators/",
       "pubDate": "Fri, 27 Nov 2026 15:02:00 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Tusindvis af danske studerendes telefonnumre l?kket",
-      "title_en": "Thousands of Danish students? phone numbers leaked",
-      "summary_da": "Mindst 15.338 telefonnumre tilh?rende gymnasieelever er blevet l?kket i forbindelse med et datasikkerhedsbrud. H?ndelsen blev annonceret af Gymnasief?llesskabet, en sammenslutning af danske gymnasier. Uddannelsesmonitor rapporterede ogs? om bruddet fredag. ...",
-      "summary_en": "At least 15,338 phone numbers belonging to high school students have been leaked in a data security breach. The incident was announced by Gymnasief?llesskabet, an association of Danish high schools. The education news outlet Uddannelsesmonitor also reported on the breach on Friday. The...",
-      "link": "https://cphpost.dk/2026-11-27/news/round-up/thousands-of-danish-students-phone-numbers-leaked/",
-      "pubDate": "Fri, 27 Nov 2026 15:01:00 +0000"
     }
   ]
 }
