@@ -1,150 +1,78 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T07:42:13.198Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T07:42:41.894Z",
   "items": [
     {
       "source": "DR Indland",
-      "title_da": "Trine ville ?nske, at lovforslag havde eksisteret, da hun mistede sin mand",
-      "title_en": "Trine wishes bills had existed when she lost her husband",
-      "summary_da": "I dag forventes nyt lovforslag at blive vedtaget i Folketinget. Det skal sikre for?ldre ret til sorgorlov, hvis en medfor?lder d?r.",
-      "summary_en": "A new bill is expected to be passed in the Danish Parliament today. It will ensure parents the right to bereavement leave if a co-parent dies.",
-      "link": "https://www.dr.dk/nyheder/indland/trine-ville-oenske-lovforslag-havde-eksisteret-da-hun-mistede-sin-mand",
-      "pubDate": "Thu, 03 Dec 2026 05:34:00 GMT"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "NATO forventes at springe det ?rlige topm?de i 2027 over, da Tirana-m?det er udskudt.",
-      "title_en": "NATO expected to skip annual summit in 2027 as Tirana meeting is postponed",
-      "summary_da": "For f?rste gang siden Ruslands fuldskala invasion af Ukraine i 2022 forventes lederne af NATO's 32 medlemslande ikke at samles til et ?rligt topm?de n?ste ?r. M?det, der oprindeligt var planlagt til at finde sted i Tirana, Albanien, er blevet udskudt p? ubestemt tid og vil sandsynligvis ikke finde sted f?r 2028. Den danske udenrigsminister [?]",
-      "summary_en": "For the first time since Russia?s full-scale invasion of Ukraine in 2022, the leaders of NATO?s 32 member countries are not expected to gather for an annual summit next year. The meeting, originally scheduled to take place in Tirana, Albania, has been postponed indefinitely and is unlikely to take place before 2028. Danish Foreign Minister [?]",
-      "link": "https://cphpost.dk/2026-12-03/global/nato-expected-to-skip-annual-summit-in-2027-as-tirana-meeting-is-postponed/",
-      "pubDate": "Thu, 03 Dec 2026 05:29:33 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Elpriserne i Danmark n?r i dag det h?jeste niveau i 13 ?r.",
-      "title_en": "Electricity prices in Denmark set to reach their highest level in 13 years today",
-      "summary_da": "Energiselskaber opfordrer forbrugerne til at reducere deres elforbrug, da priserne forventes at n?rme sig 10 kr. pr. kilowatt-time inklusive moms og distributionsafgifter. If?lge energiselskabet Norlys vil engrosprisen p? el n? 7,07 kr. pr. kilowatt-time i Jylland og Fyn mellem kl. 16.00 og 17.00 torsdag, det h?jeste niveau registreret i [?]",
-      "summary_en": "Energy companies are urging consumers to reduce their electricity consumption as prices are expected to approach 10 DKK per kilowatt-hour, including VAT and distribution charges. According to energy company Norlys, the wholesale electricity price will reach 7.07 DKK per kilowatt-hour in Jutland and Funen between 4 and 5 p.m. on Thursday, the highest recorded in [?]",
-      "link": "https://cphpost.dk/2026-12-03/news/round-up/electricity-prices-in-denmark-set-to-reach-their-highest-level-in-13-years-today/",
-      "pubDate": "Thu, 03 Dec 2026 05:29:30 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Influenza- og COVID-19-infektioner og hospitalsindl?ggelser stiger",
-      "title_en": "Influenza and COVID-19 infections and hospitalizations on the rise",
-      "summary_da": "Flere mennesker i hele landet bliver syge med luftvejsinfektioner, efterh?nden som vinteren s?tter ind, if?lge de seneste tal fra Statens Serum Institut (SSI), Danmarks institut for overv?gning af infektionssygdomme. Mellem 23. og 29. november steg b?de antallet af bekr?ftede tilf?lde af influenza og COVID-19 samt relaterede hospitalsindl?ggelser sammenlignet med den foreg?ende uge. Infektion og [?]",
-      "summary_en": "More people across the country are falling ill with respiratory infections as winter sets in, according to the latest figures from Statens Serum Institut (SSI), Denmark?s infectious disease surveillance institute. Between November 23 and 29, both the number of confirmed influenza and COVID-19 cases and related hospitalizations increased compared with the previous week. Infection and [?]",
-      "link": "https://cphpost.dk/2026-12-03/news/round-up/influenza-and-covid-19-infections-and-hospitalizations-on-the-rise/",
-      "pubDate": "Thu, 03 Dec 2026 05:29:27 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Den tyske ambassade er blevet beskadiget i et russisk angreb p? Kyiv, der har kostet mindst otte mennesker livet.",
-      "title_en": "German embassy damaged in Russian attack on Kyiv that leaves at least eight dead",
-      "summary_da": "Den ukrainske pr?sident Volodymyr Zelenskyj udtalte onsdag, at russiske angreb p? den ukrainske hovedstad havde dr?bt mindst otte mennesker og s?ret snesevis flere. I et opslag p? den sociale medieplatform X bekr?ftede Zelenskyj, at den tyske ambassade i Kyiv havde lidt skade under et droneangreb. Kyivs borgmester Vitali Klitschko rapporterede p? Telegram [?]",
-      "summary_en": "Ukrainian President Volodymyr Zelenskyy said on Wednesday that Russian attacks on the Ukrainian capital had killed at least eight people and injured dozens more. In a post on the social media platform X, Zelenskyy confirmed that the German embassy in Kyiv had sustained damage during a drone attack. Kyiv Mayor Vitali Klitschko reported on Telegram [?]",
-      "link": "https://cphpost.dk/2026-12-03/global/german-embassy-damaged-in-russian-attack-on-kyiv-that-leaves-at-least-eight-dead/",
-      "pubDate": "Thu, 03 Dec 2026 05:29:24 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Danmark indf?rer sprogvejledning til offentlige institutioner for at beskytte dansk",
-      "title_en": "Denmark to introduce language guide for public institutions to protect Danish",
-      "summary_da": "Kulturminister Zenia Stampe har afsat 500.000 kr. til et initiativ, der har til form?l at fremme brugen af ??klart og korrekt dansk i kommunikationen mellem offentlige myndigheder og borgere. Dansk Sprogn?vn har f?et til opgave at udvikle vejledningen, meddelte Kulturministeriet i en pressemeddelelse torsdag. If?lge [?]",
-      "summary_en": "Culture Minister Zenia Stampe has allocated 500,000 DKK to an initiative aimed at promoting the use of clear and correct Danish in communication between public authorities and citizens. Dansk Sprogn?vn, the Danish Language Council, has been tasked with developing the guide, the Ministry of Culture announced in a press release on Thursday. According to the [?]",
-      "link": "https://cphpost.dk/2026-12-03/news/round-up/denmark-to-introduce-language-guide-for-public-institutions-to-protect-danish/",
-      "pubDate": "Thu, 03 Dec 2026 05:29:22 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Danske velg?renhedsorganisationer modtager rekordmange ans?gninger om julehj?lp",
-      "title_en": "Danish charities receive record numbers of applications for Christmas aid",
-      "summary_da": "Flere b?rnefamilier s?ger ?konomisk st?tte denne jul, hvor fem danske velg?rende organisationer rapporterer en stigning i antallet af ans?gninger sammenlignet med sidste ?r. Mens R?de Kors og Dansk Folkehj?lp har oplevet en stigning i eftersp?rgslen, har M?drehj?lpen, Bl? Kors og Frelsens H?r modtaget rekordmange ans?gninger. M?drehj?lpen, som st?tter familier i vanskelige situationer, [?]",
-      "summary_en": "More families with children are seeking financial assistance this Christmas, with five Danish charitable organizations reporting an increase in applications compared with last year. While the Red Cross and Dansk Folkehj?lp have seen demand rise, M?drehj?lpen, Bl? Kors and the Salvation Army have received record numbers of applications. M?drehj?lpen, which supports families in difficult circumstances, [?]",
-      "link": "https://cphpost.dk/2026-12-03/news/round-up/danish-charities-receive-record-numbers-of-applications-for-christmas-aid/",
-      "pubDate": "Thu, 03 Dec 2026 05:29:18 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Pentagon siger, at Kina har testet et v?ben i rummet",
-      "title_en": "Pentagon says China has tested a weapon in space",
-      "summary_da": "USA har udtrykt bekymring over Kinas voksende milit?re kapaciteter i det ydre rum efter en rapporteret v?bentest, rapporterede nyhedsbureauerne Reuters og AFP onsdag. \"Krigsministeriet er bekendt med Kinas nylige test af et rumv?ben,\" sagde en embedsmand fra Pentagon i en erkl?ring if?lge AFP. Pentagon gjorde ikke [?]",
-      "summary_en": "The United States has raised concerns about China?s growing military capabilities in outer space following a reported weapons test, news agencies Reuters and AFP reported on Wednesday. ?The Department of War is aware of China?s recent test of a space weapon,? a Pentagon official said in a statement, according to AFP. The Pentagon did not [?]",
-      "link": "https://cphpost.dk/2026-12-03/global/pentagon-says-china-has-tested-a-weapon-in-space/",
-      "pubDate": "Thu, 03 Dec 2026 05:29:13 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "\"Jeg havde mistet min stemme\": En tysk expat m?tte rejse til Australien for at indse, at K?benhavn var blevet hendes hjem",
-      "title_en": "?I had lost my voice?: A German expat had to travel to Australia to realize Copenhagen had become her home",
-      "summary_da": "Femten ?r i Danmark har v?ret et had-k?rlighedsforhold for Kerstin Schleier Day. Fra kulturelle sammenst?d til karrierem?ssige tilbageslag har hendes liv i K?benhavn ikke altid v?ret let ? men det har ?ndret hende p? m?der, hun aldrig havde forventet.",
-      "summary_en": "Fifteen years in Denmark have been a love-hate relationship for Kerstin Schleier Day. From cultural clashes to career setbacks, her life in Copenhagen hasn't always been easy ? but it has changed her in ways she never expected.",
-      "link": "https://cphpost.dk/2026-12-03/life-in-denmark/i-had-lost-my-voice-a-german-expat-had-to-travel-to-australia-to-realize-copenhagen-had-become-her-home/",
-      "pubDate": "Thu, 03 Dec 2026 05:00:00 +0000"
+      "title_da": "Skal du til julefrokost i aften? Et nej tak til alkohol er ikke altid nok",
+      "title_en": "Are you going to Christmas dinner tonight? Saying no to alcohol is not always enough",
+      "summary_da": "En unders?gelse viser, at n?sten hver tredje dansker oplever, at de skal komme med en undskyldning eller forklaring, n?r de siger nej til alkohol eller takker nej til endnu en genstand.",
+      "summary_en": "A study shows that almost every third Dane experiences having to make an excuse or explanation when they say no to alcohol or another item.",
+      "link": "https://www.dr.dk/nyheder/indland/skal-du-til-julefrokost-i-aften-et-nej-tak-til-alkohol-er-ikke-altid-nok",
+      "pubDate": "Fri, 04 Dec 2026 07:39:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Katrines hjernerystelse f?lger hende syv ?r efter: 'Enormt trist' at fjerne penge til hj?lp",
-      "title_en": "Katrine's concussion follows her seven years later: 'Incredibly sad' to remove money for help",
-      "summary_da": "Syv ?r efter sin hjernerystelse kan Katrine Capion-Kolstrup kun arbejde 10 timer om ugen. Hun ?rgrer sig over, at regeringen fjerner millionbevilling til hjernerystelsesomr?det.",
-      "summary_en": "Seven years after her concussion, Katrine Capion-Kolstrup can only work 10 hours a week. She is upset that the government is removing millions of kroner in funding for the concussion field.",
-      "link": "https://www.dr.dk/nyheder/indland/katrines-hjernerystelse-foelger-hende-syv-aar-efter-enormt-trist-fjerne-penge-til-hjaelp",
-      "pubDate": "Wed, 02 Dec 2026 21:10:00 GMT"
+      "title_da": "Chauff?r frifindes for ansvar i ulykke p? studentervogn",
+      "title_en": "Driver acquitted of liability in student van accident",
+      "summary_da": "Retten i Glostrup har frifundet en chauff?r efter en ulykke i Ish?j under studenterk?rslen sidste ?r.",
+      "summary_en": "The court in Glostrup has acquitted a driver after an accident in Ish?j during student driving last year.",
+      "link": "https://www.dr.dk/nyheder/indland/chauffoer-frifindes-ansvar-i-ulykke-paa-studentervogn",
+      "pubDate": "Fri, 04 Dec 2026 07:38:48 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Sydgr?nlands Politi melder om travle dage efter oph?velse af alkoholforbud",
-      "title_en": "South Greenland Police report busy days after alcohol ban lifted",
-      "summary_da": "Flere alkoholrelaterede anmeldelser efter at gr?nlandsk kommune ?bner for salg af alkohol.",
-      "summary_en": "More alcohol-related reviews after Greenlandic municipality opens for alcohol sales.",
-      "link": "https://www.dr.dk/nyheder/indland/groenland/sydgroenlands-politi-melder-om-travle-dage-efter-ophaevelse-af-alkoholforbud",
-      "pubDate": "Wed, 02 Dec 2026 20:30:00 GMT"
+      "title_da": "Pia Olsen Dyhr ville redde sm? skoler p? landet: Flere steder lukker de alligevel, og pengene g?r til byskoler",
+      "title_en": "Pia Olsen Dyhr wanted to save small schools in the countryside: In several places they close anyway, and the money goes to city schools",
+      "summary_da": "B?de lokale kr?fter og partier kritiserer regeringen for at sige ?t, n?r der sker noget andet.",
+      "summary_en": "Both local forces and parties criticize the government for saying one thing when something else happens.",
+      "link": "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-ville-redde-smaa-skoler-paa-landet-flere-steder-lukker-de-alligevel-og-pengene-gaar",
+      "pubDate": "Fri, 04 Dec 2026 07:02:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Jacob Kragelund rangerer ?jeblikke fra ?rets Kontant",
-      "title_en": "Jacob Kragelund ranks moments from this year's Cash",
+      "title_da": "Se kortet: S? meget er prisen p? juletr?er steget rundt i landet",
+      "title_en": "See the map: This is how much the price of Christmas trees has increased around the country",
+      "summary_da": "Der er ingen grund til panik eller juletr?shamstring trods meldinger om f?rre tr?er, siger brancheforeningen.",
+      "summary_en": "There is no reason to panic or hoard Christmas trees despite reports of fewer trees, says the industry association.",
+      "link": "https://www.dr.dk/nyheder/indland/se-kortet-saa-meget-er-prisen-paa-juletraeer-steget-rundt-i-landet",
+      "pubDate": "Fri, 04 Dec 2026 06:02:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Lyseksplosion i Kolding trods skyh?j elpris",
+      "title_en": "Light explosion in Kolding despite sky-high electricity prices",
+      "summary_da": "Kolding Light Festival falder sammen med elpriser p? det h?jeste niveau i 13 ?r.",
+      "summary_en": "Kolding Light Festival coincides with electricity prices at the highest level in 13 years.",
+      "link": "https://www.dr.dk/nyheder/indland/lyseksplosion-i-kolding-trods-skyhoej-elpris",
+      "pubDate": "Thu, 03 Dec 2026 20:34:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Politiet roser bilister efter ny praksis p? motorvejen, men ?n ting halter",
+      "title_en": "Police praise drivers for new practices on the highway, but one thing is lacking",
+      "summary_da": "I Nordjylland er bilisterne gode til at give plads p? motorvejene, n?r de h?rer udrykningen.",
+      "summary_en": "In North Jutland, drivers are good at giving way on the highways when they hear the emergency call.",
+      "link": "https://www.dr.dk/nyheder/indland/politiet-roser-bilister-efter-ny-praksis-paa-motorvejen-men-en-ting-halter",
+      "pubDate": "Thu, 03 Dec 2026 20:03:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+      "title_en": "Hackers have had access to JP/Politikens Hus' customer database",
       "summary_da": "",
       "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/jacob-kragelund-rangerer-oejeblikke-fra-aarets-kontant",
-      "pubDate": "Wed, 02 Dec 2026 19:28:00 GMT"
+      "link": "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
+      "pubDate": "Thu, 03 Dec 2026 19:49:35 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "STIL SP?RGSM?L til Kontant-v?rt: Hvordan afsl?rer man svindel?",
-      "title_en": "ASK QUESTIONS to Kontant host: How do you detect fraud?",
-      "summary_da": "Jacob Kragelund sidder klar til at svare p? sp?rgsm?l, n?r s?sonens sidste Kontant-program ruller over sk?rmen.",
-      "summary_en": "Jacob Kragelund is ready to answer questions when the season's last Kontant program rolls over the screen.",
-      "link": "https://www.dr.dk/nyheder/penge/stil-spoergsmaal-til-kontant-vaert-hvordan-afsloerer-man-svindel",
-      "pubDate": "Wed, 02 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Udenlandske klubejere skal unders?ges: 'De smadrer vores kulturinstitutioner'",
-      "title_en": "Foreign club owners must be investigated: 'They are destroying our cultural institutions'",
-      "summary_da": "En bevilling p? finansloven skal kulegrave ejerskabet i dansk topfoldbold.",
-      "summary_en": "A budget appropriation is to bury the ownership of Danish top-flight football.",
-      "link": "https://www.dr.dk/nyheder/indland/udenlandske-klubejere-skal-undersoeges-de-smadrer-vores-kulturinstitutioner",
-      "pubDate": "Wed, 02 Dec 2026 18:34:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Atomv?ben i kredsl?b og spionsatellitter: ?Den kolde krig er kommet til rummet?",
-      "title_en": "Nuclear weapons in orbit and spy satellites: 'The Cold War has come to space'",
-      "summary_da": "Det danske forsvar er langt bagefter, n?r det g?lder forsvar i rummet, siger ekspert.",
-      "summary_en": "Danish defense is far behind when it comes to defense in space, says expert.",
-      "link": "https://www.dr.dk/nyheder/indland/atomvaaben-i-kredsloeb-og-spionsatellitter-den-kolde-krig-er-kommet-til-rummet",
-      "pubDate": "Wed, 02 Dec 2026 17:45:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Nyt storsygehus g?r parkering permanent gratis for alle",
-      "title_en": "New major hospital makes parking permanently free for everyone",
-      "summary_da": "Oprindeligt skulle p?r?rende begynde at betale for parkering fra 2027 p? hospitalet i Aalborg.",
-      "summary_en": "Originally, relatives were supposed to start paying for parking from 2027 at the hospital in Aalborg.",
-      "link": "https://www.dr.dk/nyheder/indland/nyt-storsygehus-goer-parkering-permanent-gratis-alle",
-      "pubDate": "Wed, 02 Dec 2026 16:48:00 GMT"
+      "title_da": "'Rekordstor' interesse i samarbejde mellem Forsvaret og gr?nlandske virksomheder",
+      "title_en": "'Record-breaking' interest in cooperation between the Armed Forces and Greenlandic companies",
+      "summary_da": "Over hundrede gr?nlandske virksomheder deltager i den ?rlige Forsvarskonference i Nuuk. Men lokale virksomheder efterlyser konkrete muligheder.",
+      "summary_en": "Over a hundred Greenlandic companies are participating in the annual Defense Conference in Nuuk. But local companies are looking for concrete opportunities.",
+      "link": "https://www.dr.dk/nyheder/indland/groenland/rekordstor-interesse-i-samarbejde-mellem-forsvaret-og-groenlandske-virksomheder",
+      "pubDate": "Thu, 03 Dec 2026 19:17:00 GMT"
     }
   ]
 }
