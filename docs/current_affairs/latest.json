@@ -1,7 +1,79 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T07:42:10.740Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T07:41:57.812Z",
   "items": [
+    {
+      "source": "DR Indland",
+      "title_da": "Nyt angreb p? CPR-registret er blevet stoppet",
+      "title_en": "New attack on the CPR register has been stopped",
+      "summary_da": "For tredje gang p? f? m?neder er det lykkedes hackere at f? adgang til danskernes oplysninger i CPR-systemet.",
+      "summary_en": "For the third time in just a few months, hackers have succeeded in gaining access to Danes' information in the CPR system.",
+      "link": "https://www.dr.dk/nyheder/indland/nyt-angreb-paa-cpr-registret-er-blevet-stoppet",
+      "pubDate": "Sun, 13 Dec 2026 07:12:14 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Naturminister varsler nye reguleringer af dansk landbrug",
+      "title_en": "Minister of Nature announces new regulations for Danish agriculture",
+      "summary_da": "Kv?lstofregulering tr?der snart i kraft, men der skal findes flere v?rkt?jer i v?rkt?jskassen, siger minister.",
+      "summary_en": "Nitrogen regulation will soon come into effect, but more tools must be found in the toolbox, says the minister.",
+      "link": "https://www.dr.dk/nyheder/indland/naturminister-varsler-nye-reguleringer-af-dansk-landbrug",
+      "pubDate": "Sat, 12 Dec 2026 22:52:09 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Gr?nlandske unge: 'Noget s?rligt at tr?kke i uniformen'",
+      "title_en": "Greenlandic youth: 'Something special to wear in uniform'",
+      "summary_da": "",
+      "summary_en": "",
+      "link": "https://www.dr.dk/nyheder/indland/groenland/reels/groenlandske-unge-noget-saerligt-traekke-i-uniformen",
+      "pubDate": "Sat, 12 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Antallet af danske julemarkeder er stukket af, men hvorfor og hvilke er bedst?",
+      "title_en": "The number of Danish Christmas markets has skyrocketed, but why and which ones are the best?",
+      "summary_da": "I ?r er der omkring 1.000 julemarkeder i Danmark, og det er flere end nogensinde.",
+      "summary_en": "This year there are around 1,000 Christmas markets in Denmark, and that's more than ever.",
+      "link": "https://www.dr.dk/nyheder/indland/antallet-af-danske-julemarkeder-er-stukket-af-men-hvorfor-og-hvilke-er-bedst",
+      "pubDate": "Sat, 12 Dec 2026 19:34:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "?nsker til b?rn i pressede familier bliver revet v?k: 'Det er fantastisk'",
+      "title_en": "Wishes for children in pressured families are being torn away: 'It's amazing'",
+      "summary_da": "Allerede l?nge f?r juleaften er mange udsatte b?rns jule?nsker blevet opfyldt. ?nsker, der sp?nder fra leget?j til overt?j.",
+      "summary_en": "Long before Christmas Eve, many vulnerable children's Christmas wishes have been fulfilled. Wishes ranging from toys to outerwear.",
+      "link": "https://www.dr.dk/nyheder/indland/oensker-til-boern-i-pressede-familier-bliver-revet-vaek-det-er-fantastisk",
+      "pubDate": "Sat, 12 Dec 2026 18:37:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Politibetjent erkender brud p? tavshedspligt efter anekdote om kongen",
+      "title_en": "Police officer admits breach of confidentiality after anecdote about the king",
+      "summary_da": "Professor fastsl?r, at royale har krav p? samme privatlivsbeskyttelse som alle andre efter Frederik-anekdote.",
+      "summary_en": "Professor states that royals are entitled to the same privacy protection as everyone else after the Frederik anecdote.",
+      "link": "https://www.dr.dk/nyheder/indland/politibetjent-erkender-brud-paa-tavshedspligt-efter-anekdote-om-kongen",
+      "pubDate": "Sat, 12 Dec 2026 18:35:14 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Line har k?bt gave til et barn, hun aldrig m?der",
+      "title_en": "Line has bought a gift for a child she will never meet.",
+      "summary_da": "",
+      "summary_en": "",
+      "link": "https://www.dr.dk/nyheder/indland/reels/line-har-koebt-gave-til-et-barn-hun-aldrig-moeder",
+      "pubDate": "Sat, 12 Dec 2026 18:03:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Forud for bidende kold nat og varslet snevejr: K?r efter forholdene",
+      "title_en": "Ahead of a bitterly cold night and forecasted snow: Drive according to the conditions",
+      "summary_da": "Der venter en kold og nogle steder hvid nat. Vejdirektoratet opfordrer til at k?re efter forholdene.",
+      "summary_en": "A cold and sometimes white night awaits. The Danish Road Directorate urges drivers to drive according to the conditions.",
+      "link": "https://www.dr.dk/nyheder/indland/forud-bidende-kold-nat-og-varslet-snevejr-koer-efter-forholdene",
+      "pubDate": "Sat, 12 Dec 2026 16:39:24 GMT"
+    },
     {
       "source": "The Copenhagen Post",
       "title_da": "Trump: Aftalt med Putin om v?benhvile i ferien",
@@ -73,78 +145,6 @@
       "summary_en": "When weeds start growing up between the tiles or in the lawn, it can be tempting to use weed killers to handle the problem. Apparently, several private individuals in Denmark have wanted harsh products to combat the unwanted growth in the garden. In 2026 alone, the Danish Customs Agency has seized 421 shipments of illegal [?]",
       "link": "https://cphpost.dk/2026-12-12/news/round-up/illegal-pesticide-seizures-up-fivefold-in-a-year/",
       "pubDate": "Sat, 12 Dec 2026 07:23:13 +0000"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Skilsmisser og sygdom: Facebooksider deler opdigtede historier om kendte danskere",
-      "title_en": "Divorces and illness: Facebook pages share fabricated stories about famous Danes",
-      "summary_da": "Skaberne bag har et ?konomisk motiv med l?gnehistorierne, vurderer forsker.",
-      "summary_en": "The creators behind the false stories have a financial motive, the researcher believes.",
-      "link": "https://www.dr.dk/verificerer/skilsmisser-og-sygdom-facebooksider-deler-opdigtede-historier-om-kendte-danskere",
-      "pubDate": "Sat, 12 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Ekspert rystet over nyt forsvarsbudget - ordf?rere peger p? billigere l?sning",
-      "title_en": "Expert shocked by new defense budget - rapporteurs point to cheaper solution",
-      "summary_da": "I g?r fortalte forsvarsminister Jeppe Bruus (S), at prisen for de fem nye arktiske krigsskibe bliver over dobbelt s? h?j.",
-      "summary_en": "Yesterday, Minister of Defense Jeppe Bruus (S) said that the price for the five new Arctic warships will be more than twice as high.",
-      "link": "https://www.dr.dk/nyheder/indland/ekspert-rystet-over-nyt-forsvarsbudget-ordfoerere-peger-paa-billigere-loesning",
-      "pubDate": "Sat, 12 Dec 2026 05:45:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Drastisk stigning i k?b af ulovlige ukrudtsmidler",
-      "title_en": "Drastic increase in purchases of illegal weed killers",
-      "summary_da": "Minister kalder det ?dybt alvorligt?, at private k?ber farlige pesticider p? nettet.",
-      "summary_en": "The Minister calls it \"deeply serious\" that private individuals are buying dangerous pesticides online.",
-      "link": "https://www.dr.dk/nyheder/indland/drastisk-stigning-i-koeb-af-ulovlige-ukrudtsmidler",
-      "pubDate": "Sat, 12 Dec 2026 05:28:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Minister: Fejl fundet i registrering af s?ddonorer p? Rigshospitalet",
-      "title_en": "Minister: Error found in registration of sperm donors at Rigshospitalet",
-      "summary_da": "Sundhedsministeren har orienteret Folketinget om en sag om fejl p? Rigshospitalets Fertilitetsklinik.",
-      "summary_en": "The Minister of Health has informed the Danish Parliament about a case of errors at Rigshospitalet's Fertility Clinic.",
-      "link": "https://www.dr.dk/nyheder/indland/minister-fejl-fundet-i-registrering-af-saeddonorer-paa-rigshospitalet",
-      "pubDate": "Fri, 11 Dec 2026 20:51:40 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Ansat br?d sammen i baglokalet: Barejer giver julefrokostg?ster en opsang",
-      "title_en": "Employee breaks down in back room: Bar owner gives Christmas party guests a shout-out",
-      "summary_da": "Klask i r?ven og klamme kommentarer har f?et Kristian Ish?y til at l?fte pegefingeren over for juleg?sterne.",
-      "summary_en": "Slaps in the ass and nasty comments have caused Kristian Ish?y to raise his index finger at the Christmas guests.",
-      "link": "https://www.dr.dk/nyheder/indland/ansat-broed-sammen-i-baglokalet-barejer-giver-julefrokostgaester-en-opsang",
-      "pubDate": "Fri, 11 Dec 2026 20:22:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Har du m?dt Metas nuttede AI-agent? Her er, hvad du skal v?re opm?rksom p?",
-      "title_en": "Have you met Meta's cute AI agent? Here's what to look out for",
-      "summary_da": "Det er \"enormt lokkende\" at bruge den nye type AI-agenter. Men t?nk over, hvad du siger ja til, lyder det fra ekspert.",
-      "summary_en": "It's \"hugely tempting\" to use the new type of AI agents. But think about what you're saying yes to, says an expert.",
-      "link": "https://www.dr.dk/nyheder/indland/har-du-moedt-metas-nuttede-ai-agent-her-er-hvad-du-skal-vaere-opmaerksom-paa",
-      "pubDate": "Fri, 11 Dec 2026 19:24:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "M?lrettet h?rv?rk m?rkl?gger lyssignal i stort vejkryds",
-      "title_en": "Targeted vandalism darkens traffic light at major intersection",
-      "summary_da": "- Det er voldsomt. Jeg har ikke oplevet noget, der kommer i n?rheden af det i de 11 ?r, jeg har v?ret ved Aarhus Kommune, siger projektleder Asbj?rn Halskov.",
-      "summary_en": "- It's overwhelming. I haven't experienced anything close to it in the 11 years I've been at Aarhus Municipality, says project manager Asbj?rn Halskov.",
-      "link": "https://www.dr.dk/nyheder/indland/maalrettet-haervaerk-moerklaegger-lyssignal-i-stort-vejkryds",
-      "pubDate": "Fri, 11 Dec 2026 19:02:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Hospital dropper gaver efter massiv kritik af brilleklude til reng?ringsassistenter",
-      "title_en": "Hospital drops gifts after massive criticism of eyeglass cloths for cleaning assistants",
-      "summary_da": "Hos Herlev Hospital beklager man, hvis gaven er blevet set som en h?n.",
-      "summary_en": "Herlev Hospital apologizes if the gift was seen as a mockery.",
-      "link": "https://www.dr.dk/nyheder/indland/hospital-dropper-gaver-efter-massiv-kritik-af-brilleklude-til-rengoeringsassistenter",
-      "pubDate": "Fri, 11 Dec 2026 18:00:00 GMT"
     }
   ]
 }
