@@ -1,24 +1,132 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T07:42:05.166Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T07:42:02.528Z",
   "items": [
     {
       "source": "DR Indland",
-      "title_da": "Forskningschef er begejstret: Vil have ny 'recept' mod ensomhed ud til hele landet",
-      "title_en": "Research manager is excited: Wants new 'prescription' against loneliness to be available to the entire country",
-      "summary_da": "Ensomhed kan ikke behandles med medicin. Derfor har praktiserende l?ger i Vejle Kommune nu f?et endnu et redskab i v?rkt?jskassen, og det b?r bredes ud til hele landet, mener forskningschef.",
-      "summary_en": "Loneliness cannot be treated with medication. That is why general practitioners in Vejle Municipality have now gained another tool in their toolbox, and it should be expanded to the entire country, believes the head of research.",
-      "link": "https://www.dr.dk/nyheder/indland/forskningschef-er-begejstret-vil-have-ny-recept-mod-ensomhed-ud-til-hele-landet",
-      "pubDate": "Sat, 19 Dec 2026 05:58:00 GMT"
+      "title_da": "Har myndighederne styr p? det, hvis alvorlig krise rammer? Nej, frygter flertal af danskerne",
+      "title_en": "Are the authorities in control if a serious crisis hits? No, the majority of Danes fear",
+      "summary_da": "Ekspert i samfundssikkerhed kan godt forst?, at flertal har oplevelsen af, at myndighederne ikke altid har helt styr p? det.",
+      "summary_en": "Experts in public safety can understand that the majority have the experience that the authorities do not always have it completely under control.",
+      "link": "https://www.dr.dk/nyheder/indland/har-myndighederne-styr-paa-det-hvis-alvorlig-krise-rammer-nej-frygter-flertal-af-danskerne",
+      "pubDate": "Sun, 20 Dec 2026 06:55:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Trods svinevalg k?ber vi stadig fl?skesteg til 9,95 kiloet",
-      "title_en": "Despite pork choices, we still buy pork roast for 9.95 per kilo",
+      "title_da": "To naturnationalparker i ?n kommune? Det undrer borgmester",
+      "title_en": "Two national parks in one municipality? The mayor wonders.",
+      "summary_da": "Kommune har allerede ?n naturnationalpark, og det m? v?re nok, lyder kritikken.",
+      "summary_en": "The municipality already has one national nature park, and that must be enough, says the criticism.",
+      "link": "https://www.dr.dk/nyheder/indland/naturnationalparker-i-en-kommune-det-undrer-borgmester",
+      "pubDate": "Sun, 20 Dec 2026 05:30:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "F?nomen florerer p? sociale medier: Kan din mobil virkelig forme din lillefinger?",
+      "title_en": "The phenomenon is rampant on social media: Can your mobile really shape your little finger?",
+      "summary_da": "F?nomenet 'iPhone-pinky' v?kker opsigt p? sociale medier, men h?ndkirurg tvivler p? sammenh?ngen.",
+      "summary_en": "The phenomenon of 'iPhone pinky' is causing a stir on social media, but a hand surgeon doubts the connection.",
+      "link": "https://www.dr.dk/nyheder/indland/faenomen-florerer-paa-sociale-medier-kan-din-mobil-virkelig-forme-din-lillefinger",
+      "pubDate": "Sat, 19 Dec 2026 20:14:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Efter svinevalget: Se om danskerne k?ber ?kologisk gris",
+      "title_en": "After the pig election: See if Danes buy organic pork",
       "summary_da": "",
       "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/trods-svinevalg-koeber-vi-stadig-flaeskesteg-til-9-95-kiloet",
-      "pubDate": "Sat, 19 Dec 2026 05:30:00 GMT"
+      "link": "https://www.dr.dk/nyheder/indland/reels/efter-svinevalget-se-om-danskerne-koeber-oekologisk-gris",
+      "pubDate": "Sat, 19 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Tre konger skulder ved skulder sendte en besked til omverdenen, selv Mette Frederiksen m?tte kommentere",
+      "title_en": "Three kings shoulder to shoulder sent a message to the outside world, even Mette Frederiksen had to comment",
+      "summary_da": "DRs kongehusredakt?r ser tilbage p? ?ret, der er g?et i kongehuset.",
+      "summary_en": "DR's royal editor looks back on the year that has passed in the royal family.",
+      "link": "https://www.dr.dk/nyheder/indland/tre-konger-skulder-ved-skulder-sendte-en-besked-til-omverden-selv-mette-frederiksen-maatte",
+      "pubDate": "Sat, 19 Dec 2026 16:21:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Hver 6. k?ber de sidste julegaver denne weekend",
+      "title_en": "One in six people buys last-minute Christmas gifts this weekend",
+      "summary_da": "",
+      "summary_en": "",
+      "link": "https://www.dr.dk/nyheder/indland/reels/hver-6-koeber-de-sidste-julegaver-denne-weekend",
+      "pubDate": "Sat, 19 Dec 2026 15:34:58 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Trods svinevalg k?ber danskerne masser af billig julegris: Hvad g?r politikerne nu?",
+      "title_en": "Despite the pig election, Danes buy lots of cheap Christmas pigs: What do politicians do now?",
+      "summary_da": "Selvom snakken om dyrevelf?rd fylder mere p? Christiansborg, s? fl?r danskerne stadig billige fl?skestege op af k?lediskene.",
+      "summary_en": "Even though talk of animal welfare is taking up more space at Christiansborg Palace, Danes are still snatching up cheap pork roasts from the refrigerated counters.",
+      "link": "https://www.dr.dk/nyheder/indland/trods-svinevalg-koeber-danskerne-masser-af-billig-julegris-hvad-goer-politikerne-nu",
+      "pubDate": "Sat, 19 Dec 2026 15:12:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Grisens liv i de danske stalde",
+      "title_en": "The life of the pig in the Danish stables",
+      "summary_da": "N?r danskerne handler til julebordet, v?lger langt de fleste den billige, konventionelle fl?skesteg. Men der er stor forskel p? ...",
+      "summary_en": "When Danes shop for their Christmas dinner, the vast majority choose the cheap, conventional pork roast. But there is a big difference between ...",
+      "link": "https://www.dr.dk/nyheder/indland/grisens-liv-i-de-danske-stalde",
+      "pubDate": "Sat, 19 Dec 2026 13:14:00 GMT"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "120 personer, der skal have dansk statsborgerskab, skal tage en ny sprogtest, de allerede har best?et.",
+      "title_en": "120 people set to receive Danish citizenship must retake language test they already passed",
+      "summary_da": "Omkring 120 personer, der forventedes at f? dansk statsborgerskab n?ste ?r, skal tage en danskpr?ve igen, som de allerede har best?et, da de er bekymrede for, at ans?gerne muligvis kendte eksamenssp?rgsm?lene p? forh?nd. Undervisningsminister Magnus Heunicke, en socialdemokrat, annoncerede...",
+      "summary_en": "Around 120 people who were expected to receive Danish citizenship next year will have to retake a Danish language test they have already passed over concerns that applicants may have known the exam questions in advance. Education Minister Magnus Heunicke, a Social Democrat, announced the...",
+      "link": "https://cphpost.dk/2026-12-19/news/round-up/120-applicants-must-retake-danish-test-for-citizenship-2/",
+      "pubDate": "Sat, 19 Dec 2026 08:26:15 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "COVID-19- og influenzainfektioner n?r et h?jt niveau i Danmark forud for jul",
+      "title_en": "COVID-19 and flu infections reach high levels in Denmark ahead of Christmas",
+      "summary_da": "COVID-19-infektioner har n?et et h?jt niveau i fire af Danmarks fem regioner, mens influenzatilf?lde og hospitalsindl?ggelser ogs? er h?je og endnu ikke har vist tegn p? at toppe, if?lge Statens Serum Institut (SSI), Danmarks institut for forskning i infektionssygdomme. Nationalt spildevands...",
+      "summary_en": "COVID-19 infections have reached high levels in four of Denmark?s five regions, while flu cases and hospital admissions are also high and have yet to show signs of peaking, according to Statens Serum Institut (SSI), Denmark?s infectious disease research institute. National wastewater...",
+      "link": "https://cphpost.dk/2026-12-19/news/round-up/covid-19-and-flu-infections-reach-high-levels-in-denmark-ahead-of-christmas/",
+      "pubDate": "Sat, 19 Dec 2026 08:25:00 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Det tog mere end en time at besvare n?sten 82.000 opkald til Danmarks l?gehj?lpelinjer.",
+      "title_en": "Nearly 82,000 calls to Denmark?s medical helplines took more than an hour to answer",
+      "summary_da": "Personer, der ringede til Danmarks vagtl?ger og akutklinikker, m?tte vente mere end en time p? svar i 81.975 tilf?lde i de f?rste 10 m?neder af 2026. Tallene, som TV 2 har indhentet fra Danmarks fem regioner, viser betydelige forskelle i ventetiderne...",
+      "summary_en": "People calling Denmark?s out-of-hours medical services and emergency helplines had to wait more than an hour for an answer on 81,975 occasions in the first 10 months of 2026. The figures, obtained by broadcaster TV 2 from Denmark?s five regions, show significant differences in waiting times...",
+      "link": "https://cphpost.dk/2026-12-19/news/round-up/nearly-82000-calls-to-denmarks-medical-helplines-took-more-than-an-hour-to-answer/",
+      "pubDate": "Sat, 19 Dec 2026 08:24:00 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "120 ans?gere skal tage den danske statsborgerskabspr?ve om",
+      "title_en": "120 applicants must retake Danish test for citizenship",
+      "summary_da": "Omkring 120 udl?ndinge, der forventede at f? dansk statsborgerskab i 2027, skal endnu engang bevise deres danskkundskaber. I mellemtiden overvejer regeringen strengere sprogkrav til fremtidige ans?gere. Omkring 120 ans?gere om dansk statsborgerskab skal tage en ny...",
+      "summary_en": "Around 120 foreigners who were expecting to receive Danish citizenship in 2027 must once again prove their Danish language skills. Meanwhile, the government is considering stricter language requirements for future applicants. Around 120 applicants for Danish citizenship will have to retake a...",
+      "link": "https://cphpost.dk/2026-12-19/general/120-applicants-must-retake-danish-test-for-citizenship/",
+      "pubDate": "Sat, 19 Dec 2026 08:23:04 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Danmark overvejer at forbyde el-scootere eller h?ve minimumsalderen for brugere.",
+      "title_en": "Denmark considers banning electric scooters or raising the minimum age for riders",
+      "summary_da": "Danmarks transportminister Karina Lorentzen overvejer at forbyde elektriske l?behjul eller h?ve minimumsalderen for at k?re dem uden opsyn af en voksen, som i ?jeblikket er sat til 15 ?r. Lorentzen, medlem af Socialistisk Folkeparti (SF), n?vnte muligheden i en kommende episode af Dansk...",
+      "summary_en": "Denmark?s Transport Minister Karina Lorentzen is considering banning electric scooters or raising the minimum age for riding them without adult supervision, currently set at 15. Lorentzen, a member of the Socialist People?s Party (SF), raised the possibility in an upcoming episode of Danish...",
+      "link": "https://cphpost.dk/2026-12-19/news/round-up/denmark-considers-banning-electric-scooters-or-raising-the-minimum-age-for-riders/",
+      "pubDate": "Sat, 19 Dec 2026 08:22:00 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Her er tallene om kriminalitet blandt indvandrere i Danmark",
+      "title_en": "Here?s what the numbers show about crime rates among immigrants in Denmark",
+      "summary_da": "Tallene s?tter sammenligningen med danskere i kontekst, med et n?rmere kig p? alder, typer af lovovertr?delser og forskelle mellem generationer.",
+      "summary_en": "The figures put the comparison with Danes in context, with a closer look at age, types of offenses and differences between generations.",
+      "link": "https://cphpost.dk/2026-12-19/life-in-denmark/heres-what-the-numbers-show-about-crime-rates-among-immigrants-in-denmark/",
+      "pubDate": "Sat, 19 Dec 2026 08:00:00 +0000"
     },
     {
       "source": "The Copenhagen Post",
@@ -30,51 +138,6 @@
       "pubDate": "Sat, 19 Dec 2026 05:00:00 +0000"
     },
     {
-      "source": "DR Indland",
-      "title_da": "PostNord arbejder p? h?jtryk i rekordtravl juletid",
-      "title_en": "PostNord is working at full speed during the record-breaking Christmas season",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/postnord-arbejder-paa-hoejtryk-i-rekordtravl-juletid",
-      "pubDate": "Fri, 18 Dec 2026 19:35:19 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Nu kommer de sm? vejboder: 'En stor sejr for demokratiet'",
-      "title_en": "Now come the small roadside stalls: 'A big victory for democracy'",
-      "summary_da": "Efter en ?relang kamp baner lov?ndring nu vejen for at sm? vejboder som Skovl?kke Frilandsgr?nt kan s?lge varer lige der, hvor de bliver produceret.",
-      "summary_en": "After a year-long struggle, a change in the law now paves the way for small roadside stalls like Skovl?kke Frilandsgr?nt to sell goods right where they are produced.",
-      "link": "https://www.dr.dk/nyheder/indland/nu-kommer-de-smaa-vejboder-en-stor-sejr-demokratiet",
-      "pubDate": "Fri, 18 Dec 2026 19:14:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Influencere f?r hug for at dele indhold med deres b?rn. Nu mener debatt?r, at tv-branchen slipper for let",
-      "title_en": "Influencers are getting slammed for sharing content with their children. Now a debater believes the TV industry is getting off too easy",
-      "summary_da": "Debatt?r Lissa Paustian efterlyser debat om, hvorvidt programmer som '?rgang 20' b?r beskytte deres medvirkende bedre.",
-      "summary_en": "Debate speaker Lissa Paustian calls for debate on whether programs like 'Year 20' should better protect their cast.",
-      "link": "https://www.dr.dk/nyheder/kultur/influencere-faar-hug-dele-deres-boern-nu-mener-debattoer-tv-branchen-slipper-let",
-      "pubDate": "Fri, 18 Dec 2026 17:43:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Stor g?rdbutik tilbagekalder alt julefjerkr? efter svindel hos leverand?ren",
-      "title_en": "Large farm store recalls all Christmas poultry after supplier fraud",
-      "summary_da": "Et ulovligt slagteri i Nordjylland har leveret ?nder til Dyssegaardens G?rdbutik i Jyllinge, som derfor har trukket alt julefjerkr? tilbage",
-      "summary_en": "An illegal slaughterhouse in North Jutland has delivered ducks to Dyssegaardens G?rdbutik in Jyllinge, which has therefore withdrawn all Christmas poultry.",
-      "link": "https://www.dr.dk/nyheder/indland/stor-gaardbutik-tilbagekalder-alt-julefjerkrae-efter-svindel-hos-leverandoeren",
-      "pubDate": "Fri, 18 Dec 2026 17:24:25 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Fanget i 10 meters h?jde - fire m?neder efter gen?bner forlystelse",
-      "title_en": "Caught at a height of 10 meters - four months after the amusement park reopens",
-      "summary_da": "Fredag formiddag gen?bnede Legoland forlystelsen Minifigure Speedway, der lukkede d. 5. august, fordi den gik i st? med 20 g?ster ombord.",
-      "summary_en": "On Friday morning, Legoland reopened the Minifigure Speedway attraction, which closed on August 5th because it stalled with 20 guests on board.",
-      "link": "https://www.dr.dk/nyheder/indland/fanget-i-10-meters-hoejde-fire-maaneder-efter-genaabner-forlystelse",
-      "pubDate": "Fri, 18 Dec 2026 16:21:00 GMT"
-    },
-    {
       "source": "The Copenhagen Post",
       "title_da": "Danmark vil bruge otte milliarder kroner p? fransk luftforsvar og etablere missilproduktion",
       "title_en": "Denmark to spend eight billion DKK on French air defense and establish missile production",
@@ -82,69 +145,6 @@
       "summary_en": "Denmark is strengthening its military cooperation with France through the purchase of a long-range air defense system and plans to establish missile production on Danish soil. Defense Minister Jeppe Bruus of the Social Democratic Party and French Defense Minister Catherine Vautrin announced the agreement at a joint press conference. The investment covers the purchase of [?]",
       "link": "https://cphpost.dk/2026-12-18/news/round-up/denmark-to-spend-eight-billion-dkk-on-french-air-defense-and-establish-missile-production/",
       "pubDate": "Fri, 18 Dec 2026 14:34:14 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Rejse til og fra K?benhavns Lufthavn med offentlig transport koster 20 kr. ekstra fra januar",
-      "title_en": "Travel to and from Copenhagen Airport by public transport to cost 20 DKK extra from January",
-      "summary_da": "Det bliver dyrere for de fleste voksne passagerer at rejse til og fra K?benhavns Lufthavn med bus, metro eller tog fra den 17. januar 2027. Der vil blive lagt et till?g p? 20 kr. oven i standardbilletprisen, meddelte Metroselskabet, der er ansvarlig for K?benhavns metrosystem, i en pressemeddelelse. Passagerer med pendlerkort, ungdomskort og andre [?]",
-      "summary_en": "Traveling to and from Copenhagen Airport by bus, metro or train will become more expensive for most adult passengers from January 17, 2027. A surcharge of 20 DKK will be added to the standard ticket price, Metroselskabet, the company responsible for Copenhagen?s metro system, announced in a press release. However, passengers with commuter cards, youth [?]",
-      "link": "https://cphpost.dk/2026-12-18/news/round-up/travel-to-and-from-copenhagen-airport-by-public-transport-to-cost-20-dkk-extra-from-january/",
-      "pubDate": "Fri, 18 Dec 2026 14:34:11 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Ukraine ?bner alle seks forhandlingsomr?der p? vejen mod EU-medlemskab",
-      "title_en": "Ukraine opens all six negotiating areas on path to EU membership",
-      "summary_da": "Ukraine har n?et endnu en milep?l i sit fors?g p? at blive medlem af Den Europ?iske Union efter at have modtaget godkendelse til at indlede forhandlinger p? de sidste to af seks omr?der, der d?kker medlemskabskrav. Irlands minister for europ?iske anliggender, Thomas Byrne, annoncerede beslutningen efter en regeringskonference fredag. De to forhandlingsomr?der d?kker gr?n omstilling og milj?, da [?]",
-      "summary_en": "Ukraine has reached another milestone in its bid to join the European Union after receiving approval to begin negotiations in the final two of six areas covering membership requirements. Ireland?s Minister for European Affairs, Thomas Byrne, announced the decision following an intergovernmental conference on Friday. The two negotiating areas cover green transition and environment, as [?]",
-      "link": "https://cphpost.dk/2026-12-18/global/ukraine-opens-all-six-negotiating-areas-on-path-to-eu-membership/",
-      "pubDate": "Fri, 18 Dec 2026 14:34:08 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Realkredit Danmark id?mte en b?de p? 1,4 millioner kroner for forkerte lejlighedsvurderinger",
-      "title_en": "Realkredit Danmark fined 1.4 million DKK over incorrect apartment valuations",
-      "summary_da": "Den danske realkreditudbyder Realkredit Danmark anvendte en forkert metode til at vurdere cirka 450 privatejede lejligheder, der var udlejet til tredjeparter over en fem?rig periode. Finanstilsynet meddelte, at virksomheden var blevet id?mt en b?de, efter at myndigheden anmeldte det til politiet i februar. N?r realkreditudbydere vurderer privatejede lejligheder [?]",
-      "summary_en": "Danish mortgage lender Realkredit Danmark used an incorrect method to value approximately 450 privately owned apartments rented out to third parties over a five-year period. Finanstilsynet, the Danish Financial Supervisory Authority, announced that the company had been fined after the authority reported it to the police in February. When mortgage lenders value privately owned apartments [?]",
-      "link": "https://cphpost.dk/2026-12-18/news/round-up/realkredit-danmark-fined-1-4-million-dkk-over-incorrect-apartment-valuations/",
-      "pubDate": "Fri, 18 Dec 2026 14:34:04 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Tidligere ambassad?r forventer, at forholdet mellem Danmark og Indien vil modst? Niels Holks udleveringsdom",
-      "title_en": "Former ambassador expects Denmark-India relations to withstand Niels Holck extradition ruling",
-      "summary_da": "?stre Landsrets beslutning fredag ??om ikke at udlevere den danske statsborger Niels Holck til Indien vil sandsynligvis ikke skade de diplomatiske forbindelser mellem de to lande, if?lge den tidligere danske ambassad?r i Indien, Freddy Svane. Svane, der fungerede som ambassad?r under den diplomatiske krise, der blev udl?st af Holck-sagen, mener, at det bilaterale samarbejde siden er blevet [?]",
-      "summary_en": "The Eastern High Court?s decision on Friday not to extradite Danish citizen Niels Holck to India is unlikely to damage diplomatic relations between the two countries, according to former Danish ambassador to India Freddy Svane. Svane, who served as ambassador during the diplomatic crisis triggered by the Holck case, believes bilateral cooperation has since become [?]",
-      "link": "https://cphpost.dk/2026-12-18/global/former-ambassador-expects-denmark-india-relations-to-withstand-niels-holck-extradition-ruling/",
-      "pubDate": "Fri, 18 Dec 2026 14:34:01 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Fosfat stort set udfaset fra vaske- og opvaskemidler i Danmark",
-      "title_en": "Phosphate largely phased out of laundry and dishwasher detergents in Denmark",
-      "summary_da": "Brugen af ??fosfat i reng?ringsmidler til husholdningen er faldet betydeligt i l?bet af de sidste to ?rtier, if?lge en ny unders?gelse fra Milj?styrelsen. Styrelsen unders?gte 217 forbrugerprodukter, herunder vaskemidler, toiletrens, reng?ringsklude og universalreng?ringsmidler. Ingen af ??de unders?gte vaskemidler indeholdt fosfat, mens kun 4,5 procent af [?]",
-      "summary_en": "The use of phosphate in household cleaning products has declined considerably over the past two decades, according to a new survey by the Danish Environmental Protection Agency. The agency examined 217 consumer products, including detergents, toilet cleaners, cleaning wipes and all-purpose cleaners. None of the laundry detergents examined contained phosphate, while only 4.5 percent of [?]",
-      "link": "https://cphpost.dk/2026-12-18/news/round-up/phosphate-largely-phased-out-of-laundry-and-dishwasher-detergents-in-denmark/",
-      "pubDate": "Fri, 18 Dec 2026 14:33:58 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "S?dan laver du traditionelle danske juledesserter og v?lger de drikkevarer, der skal serveres til din julefrokost",
-      "title_en": "How to make traditional Danish Christmas desserts and choose the drinks to serve with your Christmas lunch",
-      "summary_da": "Fra traditionel risalamande og hjemmelavet julekonfekt til snaps og dansk sk?letikette forklarer kok Erik Frandsen, hvad man skal servere, hvad man skal drikke, og hvad man skal medbringe til en traditionel dansk julefrokost.",
-      "summary_en": "From traditional risalamande and homemade Christmas sweets to snaps and Danish toasting etiquette, chef Erik Frandsen explains what to serve, what to drink and what to bring to a traditional Danish julefrokost.",
-      "link": "https://cphpost.dk/2026-12-18/life-in-denmark/how-to-make-traditional-danish-christmas-desserts-and-choose-the-drinks-to-serve-with-your-christmas-lunch/",
-      "pubDate": "Fri, 18 Dec 2026 14:30:00 +0000"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "De vil ikke lave LGBTQ+-h?ndbog om: 'Det er b?de vores faglige og menneskelige st?sted, der g?r det sv?rt'",
-      "title_en": "They won't make an LGBTQ+ handbook: 'It's both our professional and human standpoint that makes it difficult'",
-      "summary_da": "H?ndbogen, som skal hj?lpe sundhedspersonale i Region Syddanmark i deres m?de med LGBTQ+-personer, har v?ret omstridt. Det er nu op til regionsr?det at beslutte, hvad der skal ske med den.",
-      "summary_en": "The handbook, which is intended to help healthcare professionals in the Region of Southern Denmark in their encounters with LGBTQ+ people, has been controversial. It is now up to the regional council to decide what to do with it.",
-      "link": "https://www.dr.dk/nyheder/indland/de-vil-ikke-lave-lgbtq-haandbog-om-det-er-baade-vores-faglige-og-menneskelige-staasted-der-goer-det",
-      "pubDate": "Fri, 18 Dec 2026 13:22:00 GMT"
     }
   ]
 }
