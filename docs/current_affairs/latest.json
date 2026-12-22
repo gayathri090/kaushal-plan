@@ -1,150 +1,150 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T07:42:13.977Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:42:18.613Z",
   "items": [
     {
       "source": "DR Indland",
-      "title_da": "Str?mafbrydelse i K?benhavn og p? Frederiksberg",
-      "title_en": "Power outage in Copenhagen and Frederiksberg",
+      "title_da": "Byr?d indf?rer loft p? 3 minutters taletid til m?der",
+      "title_en": "City Council introduces a 3-minute speaking time limit for meetings",
+      "summary_da": "Politikere i byr?d skal stramme t?jlerne p? mundt?jet for fremtidens m?der.",
+      "summary_en": "Politicians in city council must tighten the reins on their mouthpieces for future meetings.",
+      "link": "https://www.dr.dk/nyheder/indland/byraad-indfoerer-loft-paa-3-minutters-taletid-til-moeder",
+      "pubDate": "Tue, 22 Dec 2026 07:30:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Mange unge plasmadonorer: Agnete giver sit blod og f?r cellerne tilbage",
+      "title_en": "Many young plasma donors: Agnete gives her blood and gets the cells back",
+      "summary_da": "Ny tappeafdeling i Herning har tappet flere tons blodplasma p? et ?r.",
+      "summary_en": "New blood plasma collection department in Herning has collected several tons of blood plasma in one year.",
+      "link": "https://www.dr.dk/nyheder/indland/mange-unge-plasmadonorer-agnete-giver-sit-blod-og-faar-cellerne-tilbage",
+      "pubDate": "Tue, 22 Dec 2026 05:48:00 GMT"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Nordkorea udvider atomarsenal, da Kim Jong-un udelukker forhandlinger om nedrustning.",
+      "title_en": "North Korea to expand nuclear arsenal as Kim Jong Un rules out negotiations over disarmament",
+      "summary_da": "Nordkoreas leder Kim Jong-un har lovet at styrke landets atomarsenal og gentaget, at dets status som atommagt er uigenkaldelig, og at dets v?ben ikke er til forhandling, rapporterede statslige medier. Kim fremsatte bem?rkningerne p? et ?rligt m?de i regeringspartiet, der begyndte fredag, hvor han freml?gger [?]",
+      "summary_en": "North Korean leader Kim Jong Un has pledged to strengthen the country?s nuclear arsenal, reiterating that its status as a nuclear power is irreversible and that its weapons are not up for negotiation, state media reported. Kim made the remarks at an annual meeting of the ruling party that began Friday, where he sets out [?]",
+      "link": "https://cphpost.dk/2026-12-22/global/north-korea-to-expand-nuclear-arsenal-as-kim-jong-un-rules-out-negotiations-over-disarmament/",
+      "pubDate": "Tue, 22 Dec 2026 05:23:30 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Iran siger, at de angreb et amerikansk missilforsvarssystem p? en milit?rbase i Kuwait",
+      "title_en": "Iran says it attacked US missile defense system at military base in Kuwait",
+      "summary_da": "Irans revolutionsgarde sagde tirsdag, at den havde affyret jord-til-jord-missiler mod et amerikansk Patriot-missilforsvarssystem p? Ali Al Salem-luftbasen i Kuwait. Revolutionsgarden sagde, at angrebet var en geng?ldelse for, hvad den beskrev som en amerikansk kr?nkelse af iransk luftrum og et mislykket angreb n?r Jask i det sydlige [?]",
+      "summary_en": "Iran?s Revolutionary Guard said Tuesday that it had fired surface-to-surface missiles at a US Patriot missile defense system at the Ali Al Salem Air Base in Kuwait. The Revolutionary Guard said the attack was in retaliation for what it described as a US violation of Iranian airspace and a failed attack near Jask in southern [?]",
+      "link": "https://cphpost.dk/2026-12-22/global/iran-says-it-attacked-us-missile-defense-system-at-military-base-in-kuwait/",
+      "pubDate": "Tue, 22 Dec 2026 05:23:27 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Den amerikanske kongres vedtager et lovforslag, der strammer eksportkontrollen for AI-chips, hvilket v?kker bekymring i Europa.",
+      "title_en": "US Congress passes bill tightening AI chip export controls, raising concerns in Europe",
+      "summary_da": "Amerikanske lovgivere vedtog mandag et lovforslag, der vil stramme kontrollen med eksport af avancerede mikrochips, der anvendes i kunstig intelligens, og kr?ve, at amerikanske allierede begr?nser salget af chipfremstillingsudstyr til Kina. Repr?sentanternes Hus godkendte enstemmigt lovforslaget, efter at Senatet vedtog det s?ndag. Det afventer nu den amerikanske pr?sident Donald Trumps underskrift, f?r det bliver [?]",
+      "summary_en": "US lawmakers passed a bill Monday that would tighten controls on exports of advanced microchips used in artificial intelligence and require US allies to restrict sales of chipmaking equipment to China. The House of Representatives unanimously approved the bill after the Senate passed it Sunday. It now awaits US President Donald Trump?s signature to become [?]",
+      "link": "https://cphpost.dk/2026-12-22/global/us-congress-passes-bill-tightening-ai-chip-export-controls-raising-concerns-in-europe/",
+      "pubDate": "Tue, 22 Dec 2026 05:23:24 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Danmark forbyder fiskeri i yderligere 16 havomr?der som en del af biodiversitetsaftalen",
+      "title_en": "Denmark to ban fishing in 16 more marine areas as part of biodiversity agreement",
+      "summary_da": "Danmark har indg?et en bred politisk aftale om at udpege 16 yderligere havomr?der som strengt beskyttede, hvilket bringer landet t?ttere p? m?let om at s?tte 10 % af sine farvande under streng beskyttelse inden 2030. Aftalen d?kker 2.150 kvadratkilometer, et omr?de st?rre end de danske ?er Lolland og Falster tilsammen og svarende til [?]",
+      "summary_en": "Denmark has reached a broad political agreement to designate 16 additional marine areas as strictly protected, bringing the country closer to its goal of placing 10% of its waters under strict protection by 2030. The agreement covers 2,150 square kilometers, an area larger than the Danish islands of Lolland and Falster combined and equivalent to [?]",
+      "link": "https://cphpost.dk/2026-12-22/news/round-up/denmark-to-ban-fishing-in-16-more-marine-areas-as-part-of-biodiversity-agreement/",
+      "pubDate": "Tue, 22 Dec 2026 05:23:13 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "To ud af tre danskere mods?tter sig at introducere flere nye salmer ved julegudstjenester",
+      "title_en": "Two in three Danes oppose introducing more new hymns at Christmas church services",
+      "summary_da": "To ud af tre danskere siger, at de ville foretr?kke, at kirkerne holder sig til traditionelle julesalmer frem for at introducere flere nye, if?lge en unders?gelse bestilt af Kristeligt Dagblad. Kun 13 % af respondenterne sagde, at de gerne ville h?re flere nye salmer til julegudstjenesterne, mens 22 % var uafklarede. Unders?gelsesfirmaet Norstat gennemf?rte [?]",
+      "summary_en": "Two in three Danes say they would prefer churches to stick to traditional Christmas hymns rather than introduce more new ones, according to a survey commissioned by Danish newspaper Kristeligt Dagblad. Only 13% of respondents said they would like to hear more new hymns at Christmas services, while 22% were undecided. Polling company Norstat conducted [?]",
+      "link": "https://cphpost.dk/2026-12-22/news/round-up/two-in-three-danes-oppose-introducing-more-new-hymns-at-christmas-church-services/",
+      "pubDate": "Tue, 22 Dec 2026 05:23:10 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Danmarks nationale retningslinjer for datacentre kan blive forsinket",
+      "title_en": "Denmark?s national guidelines for data centers may be delayed",
+      "summary_da": "Danmarks nationale retningslinjer for datacentre er muligvis ikke klar f?r midt i januar, rapporterede den regionale avis Folketidende med henvisning til unavngivne kilder. I begyndelsen af ??december rapporterede det politiske nyhedsmedie Altinget, at retningslinjerne forventedes omkring jul. Den 17. december...",
+      "summary_en": "Denmark?s national guidelines for data centers may not be ready until mid-January, regional newspaper Folketidende reported, citing unnamed sources. In early December, political news outlet Altinget reported that the guidelines were expected around Christmas. On Dec. 17, Lolland City Council...",
+      "link": "https://cphpost.dk/2026-12-22/news/round-up/denmarks-national-guidelines-for-data-centers-may-be-delayed/",
+      "pubDate": "Tue, 22 Dec 2026 05:22:00 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Dansk alternativ til Facebook kan afh?nge af amerikansk kunstig intelligens",
+      "title_en": "Danish alternative to Facebook may depend on American AI",
+      "summary_da": "Theta, en dansk social medieplatform, der blev lanceret for at mindske afh?ngigheden af ??amerikanske tech-giganter, kan i h?j grad selv v?re afh?ngig af kunstig intelligens udviklet af amerikanske virksomheder, if?lge IT-eksperter interviewet af Kristeligt Dagblad. Eksperterne baserede deres vurdering p? Thetas...",
+      "summary_en": "Theta, a Danish social media platform launched to reduce dependence on American tech giants, may itself rely heavily on artificial intelligence developed by US companies, according to IT experts interviewed by Danish newspaper Kristeligt Dagblad. The experts based their assessment on Theta?s...",
+      "link": "https://cphpost.dk/2026-12-22/news/round-up/danish-alternative-to-facebook-may-depend-on-american-ai/",
+      "pubDate": "Tue, 22 Dec 2026 05:21:00 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Mand id?mt 14 ?rs f?ngsel for terrorisme og frataget dansk statsborgerskab for brandstiftelse af j?disk kvindes hjem",
+      "title_en": "Man sentenced to 14 years for terrorism and stripped of Danish citizenship over arson attack on Jewish woman?s home",
+      "summary_da": "K?benhavns Byret id?mte mandag den 23-?rige Jason Frost 14 ?rs f?ngsel for terrorisme, efter at han i 2024 satte ild til en j?disk kvindes lejlighed p? Amager i K?benhavn. Retten fratog ogs? Frost, tidligere kendt som Rami Al Khafaji Chohily, sit danske statsborgerskab og beordrede...",
+      "summary_en": "Copenhagen City Court sentenced 23-year-old Jason Frost to 14 years in prison Monday for terrorism after he set fire to a Jewish woman?s apartment on Amager in Copenhagen in 2024. The court also stripped Frost, formerly known as Rami Al Khafaji Chohily, of his Danish citizenship and ordered...",
+      "link": "https://cphpost.dk/2026-12-22/news/round-up/man-sentenced-to-14-years-for-terrorism-and-stripped-of-danish-citizenship-over-arson-attack-on-jewish-womans-home/",
+      "pubDate": "Tue, 22 Dec 2026 05:20:00 +0000"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Busser og lejebiler hitter op til jul efter et sv?rt ?r for DSB",
+      "title_en": "Buses and rental cars are hitting the road for Christmas after a difficult year for DSB",
+      "summary_da": "Efter et ?r med togkaos melder busselskaber og biludlejningsfirma om ekstra stor juletravlhed.",
+      "summary_en": "After a year of train chaos, bus companies and car rental companies are reporting extra Christmas rush.",
+      "link": "https://www.dr.dk/nyheder/indland/busser-og-lejebiler-hitter-op-til-jul-efter-et-svaert-aar-dsb",
+      "pubDate": "Tue, 22 Dec 2026 04:51:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Kvinde er faldet over bord fra en f?rge i Storeb?lt",
+      "title_en": "Woman has fallen overboard from a ferry in the Great Belt",
+      "summary_da": "Der er ikke noget, der tyder p? en kriminel handling, siger politiet.",
+      "summary_en": "There is no indication of criminal activity, police say.",
+      "link": "https://www.dr.dk/nyheder/indland/kvinde-er-faldet-over-bord-fra-en-faerge-i-storebaelt",
+      "pubDate": "Tue, 22 Dec 2026 04:30:52 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Joy har ikke modtaget en personlig undskyldning, selvom kommunen har undskyldt offentligt: 'Det er hul i hovedet'",
+      "title_en": "Joy has not received a personal apology, even though the municipality has apologized publicly: 'It's a big mistake'",
+      "summary_da": "Nyborg Kommune skriver i en pressemeddelse, at den undskylder for brug af AI i sagsbehandling, men i kommunens brev til borger, stod der ikke undskyld.",
+      "summary_en": "Nyborg Municipality writes in a press release that it apologizes for the use of AI in case processing, but the municipality's letter to citizens did not contain an apology.",
+      "link": "https://www.dr.dk/nyheder/indland/joy-har-ikke-modtaget-en-personlig-undskyldning-selvom-kommunen-har-undskyldt-offentligt-det-er-hul",
+      "pubDate": "Mon, 21 Dec 2026 20:47:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Hjem til jul? Her er de bedste r?d",
+      "title_en": "Home for Christmas? Here are the best tips",
       "summary_da": "",
       "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/stroemafbrydelse-i-koebenhavn-og-paa-frederiksberg",
-      "pubDate": "Mon, 21 Dec 2026 07:01:55 GMT"
+      "link": "https://www.dr.dk/nyheder/indland/reels/hjem-til-jul-her-er-de-bedste-raad",
+      "pubDate": "Mon, 21 Dec 2026 19:04:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Skal du hjem til jul i elbil? S? kan du risikere at holde i k? to gange",
-      "title_en": "Are you going home for Christmas in an electric car? Then you risk waiting in line twice",
-      "summary_da": "Siden sidste jul er der kommet mere end 200.000 flere elbiler p? vejene. FDM sp?r rift om lynladerne som aldrig f?r. S?dan kommer du hurtigere hjem til jul.",
-      "summary_en": "Since last Christmas, more than 200,000 more electric cars have been on the roads. FDM predicts demand for fast chargers like never before. This is how you get home faster for Christmas.",
-      "link": "https://www.dr.dk/nyheder/indland/skal-du-hjem-til-jul-i-elbil-saa-kan-du-risikere-holde-i-koe-gange",
-      "pubDate": "Mon, 21 Dec 2026 06:47:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Sur smiley og politianmeldelse: Farlige giftstoffer fundet i kommenfr? i basar",
-      "title_en": "Angry smiley and police report: Dangerous toxins found in cumin seeds in bazaar",
-      "summary_da": "I hele kommen og kommenpulver fandt F?devarestyrelsen markante overskridelser af gr?nsev?rdien for et naturligt giftstof.",
-      "summary_en": "The Danish Veterinary and Food Administration found significant exceedances of the limit value for a natural toxin in whole cumin and cumin powder.",
-      "link": "https://www.dr.dk/nyheder/indland/sur-smiley-og-politianmeldelse-farlige-giftstoffer-fundet-i-kommenfroe-i-basar",
-      "pubDate": "Mon, 21 Dec 2026 06:24:14 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Gr?nlands ledere havde en plan klar, hvis USA bortf?rte Jens-Frederik Nielsen",
-      "title_en": "Greenland's leaders had a plan ready if the US abducted Jens-Frederik Nielsen",
-      "summary_da": "Angreb p? Venezuela skabte frygt hos Gr?nlands regeringstop. Nu l?fter de sl?ret for nye detaljer.",
-      "summary_en": "Attacks on Venezuela caused fear among Greenland's top government officials. Now they are revealing new details.",
-      "link": "https://www.dr.dk/nyheder/indland/groenland/groenlands-ledere-havde-en-plan-klar-hvis-usa-bortfoerte-jens-frederik-nielsen",
-      "pubDate": "Mon, 21 Dec 2026 06:12:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Lydhalsb?nd v?kker h?b om f?rre ulveangreb",
-      "title_en": "Sound collars raise hope for fewer wolf attacks",
-      "summary_da": "Et halsb?nd, der udsender en h?jfrekvent lyd, kan v?re med til at skr?mme ulve v?k fra husdyr.",
-      "summary_en": "A collar that emits a high-frequency sound can help scare wolves away from livestock.",
-      "link": "https://www.dr.dk/nyheder/indland/lydhalsbaand-vaekker-haab-om-faerre-ulveangreb",
-      "pubDate": "Mon, 21 Dec 2026 05:44:50 GMT"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Dansk st?tte til forbud mod skolet?rkl?der stiger p? fire ?r",
-      "title_en": "Danish support for school headscarf ban surges in four years",
-      "summary_da": "St?tten til at forbyde piger at b?re hovedt?rkl?der i danske skoler er steget kraftigt, hvilket har efterladt offentligheden n?sten ligeligt delt i sp?rgsm?let. En Voxmeter-m?ling viste, at 44 procent st?tter et forbud i offentlige og private skoler, en stigning fra 28,2 procent i august 2022. Modstanden er faldet fra 56,1 procent til 46 procent, mens 10 [?]",
-      "summary_en": "Support for banning girls from wearing headscarves in Danish schools has risen sharply, leaving the public almost evenly divided on the issue. A Voxmeter poll found that 44 percent support a ban in public and private schools, up from 28.2 percent in August 2022. Opposition has fallen from 56.1 percent to 46 percent, while 10 [?]",
-      "link": "https://cphpost.dk/2026-12-21/news/round-up/danish-support-for-school-headscarf-ban-surges-in-four-years/",
-      "pubDate": "Mon, 21 Dec 2026 05:22:53 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Ny dansk region beholder to l?gehj?lpsnumre efter fusion",
-      "title_en": "New Danish region will keep two medical helpline numbers after merger",
-      "summary_da": "Indbyggere i den nye Region ?stjylland skal fortsat bruge to forskellige l?gehj?lpslinjer uden for normal ?bningstid, n?r regionen ?bner den 1. januar. Personer i den tidligere Region Sj?lland skal ringe 1818, mens personer i den tidligere Region Hovedstaden skal forts?tte med at ringe 1813. Numrene er baseret p?, hvor den, der ringer op, befinder sig, oplyser Region Hovedstaden. [?]",
-      "summary_en": "Residents of Denmark?s new Region Eastern Denmark must continue using two different after-hours medical helplines when the region launches January 1. People in the former Region Zealand must call 1818, while those in the former Capital Region must continue calling 1813. The numbers are based on where the caller is located, the Capital Region said. [?]",
-      "link": "https://cphpost.dk/2026-12-21/news/round-up/new-danish-region-will-keep-two-medical-helpline-numbers-after-merger/",
-      "pubDate": "Mon, 21 Dec 2026 05:22:50 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "N?sten halvdelen af ??danskerne ?nsker et fuldst?ndigt forbud mod privat fyrv?rkeri",
-      "title_en": "Nearly half of Danes want complete ban on private fireworks",
-      "summary_da": "Danskerne er meget uenige om, hvorvidt private personer skal have lov til at affyre fyrv?rkeri, selvom mere end 80 procent ikke har planer om at bruge det nyt?rsaften. En Voxmeter-m?ling viste, at 48,7 procent st?tter et fuldst?ndigt forbud mod privat fyrv?rkeri, ogs? i den nuv?rende tilladte periode. Yderligere 42,5 procent er imod et [?]",
-      "summary_en": "Danes are closely divided over whether private individuals should be allowed to set off fireworks, although more than 80 percent do not plan to use them this New Year?s Eve. A Voxmeter poll found that 48.7 percent support a complete ban on private fireworks, including during the currently permitted period. Another 42.5 percent oppose a [?]",
-      "link": "https://cphpost.dk/2026-12-21/news/round-up/nearly-half-of-danes-want-complete-ban-on-private-fireworks/",
-      "pubDate": "Mon, 21 Dec 2026 05:22:47 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Novo kritiseret for at betale fodboldklubber, n?r for?ldre f?r helbredstjek",
-      "title_en": "Novo criticized for paying football clubs when parents get health checks",
-      "summary_da": "Novo Nordisk st?r over for kritik for en kampagne, der betaler lokale fodboldklubber 100 kr., hver gang en for?lder modtager tjek for langtidsblodsukker, kolesterol og kropsmasseindeks. M?lingerne vedr?rer sundhedsomr?der inden for medicinalvirksomhedens forretning, rapporterede Dagbladet Information. Jan Trzaskowski, professor i markedsf?ringsret ved Aalborg Universitet, beskrev [?]",
-      "summary_en": "Novo Nordisk is facing criticism over a campaign that pays local football clubs 100 DKK each time a parent receives checks for long-term blood sugar, cholesterol and body mass index. The measurements relate to health areas within the pharmaceutical company?s business, Dagbladet Information reported. Jan Trzaskowski, a professor of marketing law at Aalborg University, described [?]",
-      "link": "https://cphpost.dk/2026-12-21/news/round-up/novo-criticized-for-paying-football-clubs-when-parents-get-health-checks/",
-      "pubDate": "Mon, 21 Dec 2026 05:22:44 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Ukraine angriber Krimbroen for anden gang p? tre dage",
-      "title_en": "Ukraine strikes Crimean Bridge for second time in three days",
-      "summary_da": "Ukraine siger, at de har iv?rksat endnu et st?rre angreb p? Krimbroen, hvilket har stoppet trafikken p? tv?rs af den vigtige forbindelse mellem Rusland og den besatte Krimhalv?. Angrebet s?ndag var det andet ukrainske angreb p? broen p? tre dage, rapporterede Reuters. Ukraines milit?r sagde, at de udf?rte mere end 20 angreb mod jernbanestr?kningen [?]",
-      "summary_en": "Ukraine says it has launched another major attack on the Crimean Bridge, stopping traffic across the key connection between Russia and the occupied Crimean Peninsula. The assault Sunday was the second Ukrainian attack on the bridge in three days, Reuters reported. Ukraine?s military said it carried out more than 20 strikes against the railway section [?]",
-      "link": "https://cphpost.dk/2026-12-21/global/ukraine-strikes-crimean-bridge-for-second-time-in-three-days/",
-      "pubDate": "Mon, 21 Dec 2026 05:22:41 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Svenske apoteker l?ber t?r for COVID-19-tests i takt med stigende smittetilf?lde",
-      "title_en": "Swedish pharmacies run out of COVID-19 tests as infections rise",
-      "summary_da": "Mange svenske apoteker har udsolgt deres COVID-19-tests efter en kraftig stigning i eftersp?rgslen, if?lge Dagens Nyheter. Fysiske og online apoteker har rapporteret om mangler over hele landet. \"Eftersp?rgslen efter coronatests er steget dramatisk i den seneste uge,\" fortalte Therese ?kerlund, chef for et apotek i Uppsala, til P4 Uppland radio. Hun sagde, at ingen af ??delene [?]",
-      "summary_en": "Many Swedish pharmacies have sold out of COVID-19 tests following a sharp increase in demand, according to Dagens Nyheter. Physical and online pharmacies have reported shortages across the country. ?Demand for corona tests has increased dramatically in the past week,? Therese ?kerlund, manager of a pharmacy in Uppsala, told P4 Uppland radio. She said neither [?]",
-      "link": "https://cphpost.dk/2026-12-21/global/swedish-pharmacies-run-out-of-covid-19-tests-as-infections-rise/",
-      "pubDate": "Mon, 21 Dec 2026 05:22:36 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Et par ting du b?r vide om jul i Danmark ? og et par fejl du ikke b?r beg?",
-      "title_en": "A few things to know about Christmas in Denmark ? and a few mistakes you don?t want to make",
-      "summary_da": "Dagligvarer, apoteker, offentlige tjenester, barer, restauranter og attraktioner: her er hvad du beh?ver at vide for at planl?gge din jul og undg? ubehagelige overraskelser.",
-      "summary_en": "Groceries, pharmacies, public services, bars, restaurants and attractions: here?s what you need to know to plan your Christmas and avoid unpleasant surprises.",
-      "link": "https://cphpost.dk/2026-12-21/life-in-denmark/a-few-things-to-know-about-christmas-in-denmark-and-a-few-mistakes-you-dont-want-to-make/",
-      "pubDate": "Mon, 21 Dec 2026 05:00:00 +0000"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Gr?nlands kvinder sl?r USA og kvalificerer sig til VM i h?ndbold",
-      "title_en": "Greenland's women beat the USA and qualify for the World Handball Championship",
-      "summary_da": "Med en sejr p? 30-24 vinder h?ndbolddamerne det nordatlantiske og caribiske h?ndboldmesterskab.",
-      "summary_en": "With a 30-24 victory, the women's handball team wins the North Atlantic and Caribbean Handball Championship.",
-      "link": "https://www.dr.dk/nyheder/indland/groenland/groenlands-kvinder-slaar-usa-og-kvalificerer-sig-til-vm-i-haandbold",
-      "pubDate": "Sun, 20 Dec 2026 22:14:35 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Har folk tillid til myndighederne i en krisesituation?",
-      "title_en": "Do people trust the authorities in a crisis situation?",
+      "title_da": "Taler vi om m?nd p? en problematisk m?de?",
+      "title_en": "Are we talking about men in a problematic way?",
       "summary_da": "",
       "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/har-folk-tillid-til-myndighederne-i-en-krisesituation",
-      "pubDate": "Sun, 20 Dec 2026 21:10:00 GMT"
+      "link": "https://www.dr.dk/nyheder/indland/reels/taler-vi-om-maend-paa-en-problematisk-maade",
+      "pubDate": "Mon, 21 Dec 2026 18:44:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Ny t?lling overrasker: 663 sommerfugle-arter fundet i fynsk skov",
-      "title_en": "New count surprises: 663 butterfly species found in Funen forest",
-      "summary_da": "Et st?rre antal og flere sj?ldne arter af sommerfugle er registreret. Form?let er at vise naturgenopretning gavner dyre- og planteliv.",
-      "summary_en": "A larger number and more rare species of butterflies have been registered. The aim is to show that nature restoration benefits animal and plant life.",
-      "link": "https://www.dr.dk/nyheder/indland/ny-taelling-overrasker-663-sommerfugle-arter-fundet-i-fynsk-skov",
-      "pubDate": "Sun, 20 Dec 2026 20:44:00 GMT"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "120 personer, der skal have dansk statsborgerskab, skal tage en ny sprogtest, de allerede har best?et.",
-      "title_en": "120 people set to receive Danish citizenship must retake language test they already passed",
-      "summary_da": "Omkring 120 personer, der forventedes at f? dansk statsborgerskab n?ste ?r, skal tage en danskpr?ve igen, som de allerede har best?et, da de er bekymrede for, at ans?gerne muligvis kendte eksamenssp?rgsm?lene p? forh?nd. Undervisningsminister Magnus Heunicke, en socialdemokrat, annoncerede...",
-      "summary_en": "Around 120 people who were expected to receive Danish citizenship next year will have to retake a Danish language test they have already passed over concerns that applicants may have known the exam questions in advance. Education Minister Magnus Heunicke, a Social Democrat, announced the...",
-      "link": "https://cphpost.dk/2026-12-19/news/round-up/120-applicants-must-retake-danish-test-for-citizenship-2/",
-      "pubDate": "Sat, 19 Dec 2026 08:26:15 +0000"
+      "title_da": "Novo betaler fodboldklubber for at f? f?dre til sundhedstjek: Kan skabe 'virkelig problematiske situationer'",
+      "title_en": "Novo pays football clubs to get fathers for health checks: Can create 'really problematic situations'",
+      "summary_da": "Penge til b?rnenes fodboldklub skal f? flere m?nd til at tage imod et sundhedstjek. Men kritikere frygter, at Novo blander folkesundhed og forretning sammen.",
+      "summary_en": "Money for the children's soccer club is supposed to get more men to accept a health check. But critics fear Novo is mixing public health and business.",
+      "link": "https://www.dr.dk/nyheder/indland/novo-betaler-fodboldklubber-faa-faedre-til-sundhedstjek-kan-skabe-virkelig-problematiske-situationer",
+      "pubDate": "Mon, 21 Dec 2026 18:16:00 GMT"
     }
   ]
 }
