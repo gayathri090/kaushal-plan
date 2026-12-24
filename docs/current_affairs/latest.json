@@ -1,150 +1,150 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T07:42:09.009Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T07:42:08.320Z",
   "items": [
     {
-      "source": "DR Indland",
-      "title_da": "Her er de mest popul?re julegave?nsker i 2026",
-      "title_en": "Here are the most popular Christmas gift wishes in 2026",
-      "summary_da": "Har du ?nsket dig det samme som resten af Danmark? Her er julegaverne, vi dr?mmer allermest om i ?r.",
-      "summary_en": "Have you been wishing for the same things as the rest of Denmark? Here are the Christmas gifts we're dreaming about the most this year.",
-      "link": "https://www.dr.dk/nyheder/indland/her-er-de-mest-populaere-julegaveoensker-i-2026",
-      "pubDate": "Wed, 23 Dec 2026 06:10:00 GMT"
+      "source": "The Copenhagen Post",
+      "title_da": "Rusland rapporterer om angreb efter julev?benhvilen begynder",
+      "title_en": "Russia reports attacks after Christmas truce begins",
+      "summary_da": "Ukrainske droneangreb har dr?bt to mennesker og s?ret yderligere seks i den sydrussiske region Rostov. Guvern?ren i Rostov, Yuri Slyusar, rapporterer dette p? beskedtjenesten Telegram torsdag if?lge nyhedsbureauet Reuters. Mere end 20 droner var involveret, if?lge Slyusar. If?lge Reuters er det uklart [?]",
+      "summary_en": "Ukrainian drone attacks have killed two people and injured an additional six in the southern Russian region of Rostov. The governor of Rostov, Yuri Slyusar, reports this on the messaging service Telegram on Thursday, according to the news agency Reuters. More than 20 drones were involved, according to Slyusar. According to Reuters, it is unclear [?]",
+      "link": "https://cphpost.dk/2026-12-24/global/russia-reports-attacks-after-christmas-truce-begins/",
+      "pubDate": "Thu, 24 Dec 2026 07:11:35 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "SpaceX indr?mmer hastighedsbegr?nsninger p? ukrainsk Starlink",
+      "title_en": "SpaceX admits speed limits on Ukraine?s Starlink",
+      "summary_da": "Elon Musks teknologivirksomhed SpaceX indf?rte i oktober hastighedsbegr?nsninger p? Ukraines brug af satellitnetv?rket Starlink. Virksomheden anerkender dette i en erkl?ring p? sin hjemmeside onsdag. If?lge virksomheden skyldtes beslutningen en mistanke om, at forbindelserne blev brugt til dronekrig, hvilket er i strid med [?]",
+      "summary_en": "Elon Musk?s technology company SpaceX introduced speed restrictions in October on Ukraine?s use of the satellite network Starlink. The company acknowledges this in a statement on its website on Wednesday. According to the company, the decision was due to a suspicion that the connections were being used for drone warfare, which is in violation of [?]",
+      "link": "https://cphpost.dk/2026-12-24/global/spacex-admits-speed-limits-on-ukraines-starlink/",
+      "pubDate": "Thu, 24 Dec 2026 07:11:33 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Hundredvis af savnede erkl?ret d?de efter oversv?mmelser i Nepal",
+      "title_en": "Hundreds missing declared dead after Nepal floods",
+      "summary_da": "Nepal har erkl?ret hundredvis af mennesker, der har v?ret savnet siden oversv?mmelserne i august, d?de. Dermed stiger det officielle d?dstal til 4568. Landets katastrofemyndigheder oplyste dette torsdag if?lge nyhedsbureauet Reuters. ? Vi har nu verificeret oplysningerne om de savnede og fjernet navne, der optr?dte flere gange [?]",
+      "summary_en": "Nepal has declared hundreds of people, who have been missing since the floods in August, dead. Thus, the official death toll rises to 4568 people. The country?s disaster authority stated this on Thursday, according to the news agency Reuters. ? We have now verified the information about the missing and removed names that appeared multiple [?]",
+      "link": "https://cphpost.dk/2026-12-24/global/hundreds-missing-declared-dead-after-nepal-floods/",
+      "pubDate": "Thu, 24 Dec 2026 07:11:30 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Julen begynder med v?benhvile i Ukraine og Rusland",
+      "title_en": "Christmas begins with ceasefire in Ukraine and Russia",
+      "summary_da": "Sent onsdag tr?dte en v?benhvile mellem Ukraine og Rusland officielt i kraft. V?benhvilen begyndte klokken 22:01 dansk tid og skal sikre en periode p? 48 timer uden angreb. Det er i anledning af julen, at de to lande er blevet enige om at indstille fjendtlighederne, skriver Kyiv Independent og Reuters. Det russiske ministerium [?]",
+      "summary_en": "Late Wednesday, a ceasefire between Ukraine and Russia officially came into effect. The ceasefire began at 22:01 Danish time and is scheduled to ensure a period of 48 hours without attacks. It is on the occasion of Christmas that the two countries have agreed to halt hostilities, Kyiv Independent and Reuters write. The Russian Ministry [?]",
+      "link": "https://cphpost.dk/2026-12-24/global/christmas-begins-with-ceasefire-in-ukraine-and-russia/",
+      "pubDate": "Thu, 24 Dec 2026 07:11:26 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "En ud af fire danskere planl?gger at g? i kirke denne jul",
+      "title_en": "One in four Danes plans to go to church this Christmas",
+      "summary_da": "Danmark har det h?jeste forventede antal bes?gende i julekirken blandt protestantiske lande i Europa, if?lge en ny unders?gelse.",
+      "summary_en": "Denmark has the highest expected Christmas church attendance among Protestant countries in Europe, according to a new survey.",
+      "link": "https://cphpost.dk/2026-12-24/news/one-in-four-danes-plans-to-go-to-church-this-christmas-2/",
+      "pubDate": "Thu, 24 Dec 2026 06:46:07 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "IT-leverand?rbrud rammer 32.000 kunder p? Sunset Boulevard",
+      "title_en": "IT vendor breach hits 32,000 Sunset Boulevard customers",
+      "summary_da": "Hackere har f?et adgang til data om omkring 32.000 kunder hos den danskejede fastfoodk?de Sunset Boulevard. Sikkerhedsbruddet fandt sted hos fastfoodk?dens IT-leverand?r, Sprinting Software. Det drejer sig prim?rt om navne, e-mailadresser, telefonnumre og oplysninger om kunders medlemskab af fordels- og loyalitetsprogrammer. Ingen kreditkortoplysninger eller betalingsoplysninger [?]",
+      "summary_en": "Hackers have gained access to data about around 32,000 customers at the Danish-owned fast food chain Sunset Boulevard. The security breach occurred at the fast food chain?s IT provider, Sprinting Software. This primarily concerns names, email addresses, phone numbers, and information about customers? membership in benefit and loyalty programs. No credit card information or payment [?]",
+      "link": "https://cphpost.dk/2026-12-24/news/round-up/it-vendor-breach-hits-32000-sunset-boulevard-customers/",
+      "pubDate": "Thu, 24 Dec 2026 06:28:02 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Det koster kun 6,70 kr. at stege juleanden i ?r.",
+      "title_en": "Roasting the Christmas duck costs just DKK 6.70 this year",
+      "summary_da": "Bl?sende vejr og en betydelig reduktion af elafgiften g?r det billigere at lave julemiddag end i tidligere ?r. Hvis du laver en traditionel dansk julemiddag i dag, vil mindst ?n udgift v?re lavere end sidste ?r: den str?m, der er n?dvendig for at stege anden. If?lge energibrancheorganisationen [?]",
+      "summary_en": "Windy weather and a significant reduction in Denmark?s electricity tax are making it cheaper to prepare Christmas dinner than in previous years. If you are preparing a traditional Danish Christmas dinner today, at least one expense will be lower than last year: the electricity needed to roast the duck. According to the energy industry organisation [?]",
+      "link": "https://cphpost.dk/2026-12-24/news/round-up/roasting-the-christmas-duck-costs-just-dkk-6-70-this-year/",
+      "pubDate": "Thu, 24 Dec 2026 06:27:59 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "DMI: De fleste f?r en t?r g?tur f?r julemiddagen",
+      "title_en": "DMI: Most get a dry walk before Christmas dinner",
+      "summary_da": "Mange danskere f?r mulighed for at g? en tur i t?rvejr, inden aftensmaden spises, og der danses om juletr?et. Det siger Kasper Bonde Niebe, vagthavende meteorolog fra Danmarks Meteorologiske Institut (DMI), torsdag morgen. ? Man kan bare tage et kig p? vejrradaren og se, om der [?]",
+      "summary_en": "Many Danes will have the opportunity to go for a walk in dry weather before dinner is eaten and dancing around the Christmas tree takes place. Says Kasper Bonde Niebe, duty meteorologist from the Danish Meteorological Institute (DMI), Thursday morning. ? One can just take a look at the weather radar and see if there [?]",
+      "link": "https://cphpost.dk/2026-12-24/news/round-up/dmi-most-get-a-dry-walk-before-christmas-dinner/",
+      "pubDate": "Thu, 24 Dec 2026 06:27:55 +0000"
     },
     {
       "source": "DR Indland",
-      "title_da": "Flere er smittet med influenza og covid: Hvorn?r skal man blive v?k fra juleaften?",
-      "title_en": "More people are infected with influenza and Covid: When should you stay away from Christmas Eve?",
-      "summary_da": "Smitten med b?de influenza og covid-19 forventes at stige i forbindelse med julen.",
-      "summary_en": "Infections with both influenza and Covid-19 are expected to increase in connection with Christmas.",
-      "link": "https://www.dr.dk/nyheder/indland/flere-er-smittet-med-influenza-og-covid-hvornaar-skal-man-blive-vaek-fra-juleaften",
-      "pubDate": "Wed, 23 Dec 2026 05:45:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Juletrafik p? veje og skinner",
-      "title_en": "Christmas traffic on roads and rails",
+      "title_da": "Ketty har lavet spr?d sv?r i 37 ?r: S?dan g?r hun",
+      "title_en": "Ketty has been making crispy skin for 37 years: Here's how she does it",
       "summary_da": "",
       "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/juletrafik-paa-veje-og-skinner",
-      "pubDate": "Wed, 23 Dec 2026 05:27:33 GMT"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Oscar-vindende skuespiller og instrukt?r Clint Eastwood er d?d i en alder af 96 ?r.",
-      "title_en": "Oscar-winning actor and director Clint Eastwood dies at 96",
-      "summary_da": "Clint Eastwood, hvis karriere i Hollywood strakte sig over ?rtier og sp?ndte fra westerns og krimifilm til Oscar-vindende dramaer, d?de tirsdag p? sin ranch i Carmel, Californien. Familiens talsperson, Susie Arons, bekr?ftede d?dsfaldet over for The New York Times og CNN og sagde, at Eastwood d?de fredeligt af naturlige ?rsager. \"Som skuespiller, instrukt?r, producer og komponist er Eastwood [?]",
-      "summary_en": "Clint Eastwood, whose career in Hollywood spanned decades and ranged from westerns and crime films to Oscar-winning dramas, died Tuesday at his ranch in Carmel, California. Family spokesperson Susie Arons confirmed the death to The New York Times and CNN, saying Eastwood died peacefully of natural causes. ?As an actor, director, producer and composer, Eastwood [?]",
-      "link": "https://cphpost.dk/2026-12-23/global/oscar-winning-actor-and-director-clint-eastwood-dies-at-96/",
-      "pubDate": "Wed, 23 Dec 2026 05:12:29 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Cyberangreb afsl?rer personlige oplysninger om 35.000 journalister i Frankrig",
-      "title_en": "Cyberattack exposes personal information of 35,000 journalists in France",
-      "summary_da": "De franske myndigheder har indledt en unders?gelse af et databrud rettet mod den organisation, der er ansvarlig for at udstede officielle pressekort til journalister i Frankrig. Commission de la Carte d?Identit? des Journalistes Professionnels (CCIJP) bekr?ftede tirsdag, at personlige oplysninger tilh?rende landets 35.000 registrerede journalister var blevet stj?let, rapporterer det franske nyhedsbureau AFP. [?]",
-      "summary_en": "The French authorities have launched an investigation into a data breach targeting the organization responsible for issuing official press cards to journalists in France. The Commission de la Carte d?Identit? des Journalistes Professionnels (CCIJP) confirmed on Tuesday that personal information belonging to the country?s 35,000 registered journalists had been stolen, French news agency AFP reports. [?]",
-      "link": "https://cphpost.dk/2026-12-23/global/cyberattack-exposes-personal-information-of-35000-journalists-in-france/",
-      "pubDate": "Wed, 23 Dec 2026 05:12:26 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "For?ldre og elever mister adgang til Aula over jul",
-      "title_en": "Parents and pupils to lose access to Aula over Christmas",
-      "summary_da": "For?ldre og elever vil ikke kunne tjekke skolebeskeder, ugeplaner eller skema?ndringer p? kommunikationsplatformen Aula i flere dage i juleferien. Styrelsen for IT og L?ring gennemf?rer en planlagt nedlukning af flere IT-systemer, herunder UNI-login, som bruges til at verificere for?ldres og elevers identitet [?]",
-      "summary_en": "Parents and pupils will be unable to check school messages, weekly plans or schedule changes on the communication platform Aula for several days during the Christmas break. The Danish Agency for IT and Learning is carrying out a planned shutdown of several IT systems, including UNI-login, which is used to verify parents? and pupils? identities [?]",
-      "link": "https://cphpost.dk/2026-12-23/news/round-up/parents-and-pupils-to-lose-access-to-aula-over-christmas/",
-      "pubDate": "Wed, 23 Dec 2026 05:12:23 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Trump planl?gger at bruge R?de Kors' hovedkvarter til at udvide Det Hvide Hus-kompleks",
-      "title_en": "Trump plans to use Red Cross headquarters to expand White House complex",
-      "summary_da": "Fonden bag den amerikanske pr?sident Donald Trumps pr?sidentbibliotek har underskrevet en kontrakt om at k?be bygningen, der huser det amerikanske R?de Kors' hovedkvarter i Washington, D.C. Trump bekr?ftede aftalen i et opslag p? sin sociale medieplatform Truth Social, hvor han sagde, at ejendommen prim?rt vil blive brugt til at udvide Det Hvide Hus-kompleks. \"Der er [?]",
-      "summary_en": "The foundation behind U.S. President Donald Trump?s presidential library has signed a contract to purchase the building housing the American Red Cross headquarters in Washington, D.C. Trump confirmed the agreement in a post on his social media platform Truth Social, saying the property would primarily be used to expand the White House complex. ?There is [?]",
-      "link": "https://cphpost.dk/2026-12-23/global/trump-plans-to-use-red-cross-headquarters-to-expand-white-house-complex/",
-      "pubDate": "Wed, 23 Dec 2026 05:12:20 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Drag?r fjerner mere end 100 tr?lygtep?le af sikkerhedsm?ssige ?rsager",
-      "title_en": "Drag?r to remove more than 100 wooden lampposts over safety concerns",
-      "summary_da": "En inspektion af tr?lygtep?le i Drag?r Kommune har afsl?ret omfattende r?d, hvilket har f?et kommunen til at fjerne dem, der anses for at v?re en potentiel sikkerhedsrisiko. Ud af de 951 lygtep?le, der indtil videre er unders?gt, er 107 blevet vurderet som usikre og skal tages ned, udtalte borgmester Kenneth G?tterup til den regionale tv-station TV 2 Kosmopol. \"Jeg synes, det er uheldigt [...]",
-      "summary_en": "An inspection of wooden lampposts in Drag?r Municipality has revealed extensive rot, prompting the municipality to remove those considered a potential safety hazard. Of the 951 lampposts examined so far, 107 have been deemed unsafe and must be taken down, Mayor Kenneth G?tterup told regional broadcaster TV 2 Kosmopol. ?I do think it is unfortunate [?]",
-      "link": "https://cphpost.dk/2026-12-23/news/round-up/dragor-to-remove-more-than-100-wooden-lampposts-over-safety-concerns/",
-      "pubDate": "Wed, 23 Dec 2026 05:12:16 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Den danske kongefamilie ankommer til Aarhus en dag tidligere til julefestlighederne",
-      "title_en": "Danish royal family arrives in Aarhus a day early for Christmas celebrations",
-      "summary_da": "Kong Frederik og Dronning Mary har taget bolig p? Marselisborg Slot, hvor de skal tilbringe jul med deres fire b?rn og dronning Margrethe. Kongehusets officielle kalender viser, at familiens bop?lsskifte blev flyttet fra onsdag den 23. december til tirsdag den 22. december, en dag tidligere end oprindeligt annonceret. Kongehuset [?]",
-      "summary_en": "King Frederik and Queen Mary have taken up residence at Marselisborg Palace, where they will spend Christmas with their four children and Queen Margrethe. The Royal House?s official calendar shows that the family?s change of residence was moved from Wednesday, December 23, to Tuesday, December 22, a day earlier than originally announced. The Royal House [?]",
-      "link": "https://cphpost.dk/2026-12-23/news/round-up/danish-royal-family-arrives-in-aarhus-a-day-early-for-christmas-celebrations/",
-      "pubDate": "Wed, 23 Dec 2026 05:12:13 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Vestlige efterretningskilder mist?nker Rusland for at st? bag d?delige eksplosioner i serbiske fabriksanl?g.",
-      "title_en": "Western intelligence sources suspect Russia was behind deadly Serbian factory explosions",
-      "summary_da": "Vestlige embedsm?nd mist?nker, at eksplosionerne p? en serbisk spr?ngstoffabrik tidligere p? m?neden var resultatet af et russisk-ledet angreb, rapporterer The New York Times med henvisning til unavngivne kilder. Mindst 20 mennesker blev dr?bt og mere end 1.700 blev s?ret i eksplosionerne, som beskadigede hundredvis af hjem og tvang tusindvis af mennesker til at evakuere. [?]",
-      "summary_en": "Western officials suspect that explosions at a Serbian explosives factory earlier this month were the result of a Russian-directed attack, The New York Times reports, citing unnamed sources. At least 20 people were killed and more than 1,700 were injured in the explosions, which damaged hundreds of homes and forced thousands of people to evacuate. [?]",
-      "link": "https://cphpost.dk/2026-12-23/global/western-intelligence-sources-suspect-russia-was-behind-deadly-serbian-factory-explosions/",
-      "pubDate": "Wed, 23 Dec 2026 05:12:10 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "SpaceX har for f?rste gang genvundet begge etaper af Starship i ?n orbital mission",
-      "title_en": "SpaceX recovers both stages of Starship in a single orbital mission for the first time",
-      "summary_da": "SpaceX's Starship-rumfart?j vendte tirsdag tilbage til sit opsendelsest?rn i Texas efter at have tilbragt 22 timer i kredsl?b, hvilket markerer en milep?l i virksomhedens bestr?belser p? at udvikle fuldt genanvendelige raketter, rapporterer Reuters. Mindre end 24 timer tidligere blev den supertunge raket, der sendte Starship ud i rummet, succesfuldt fanget af robotarme p? den samme [?]",
-      "summary_en": "SpaceX?s Starship spacecraft returned to its launch tower in Texas on Tuesday after spending 22 hours in orbit, marking a milestone in the company?s efforts to develop fully reusable rockets, Reuters reports. Less than 24 hours earlier, the Super Heavy booster that launched Starship into space was successfully caught by robotic arms on the same [?]",
-      "link": "https://cphpost.dk/2026-12-23/global/spacex-recovers-both-stages-of-starship-in-a-single-orbital-mission-for-the-first-time/",
-      "pubDate": "Wed, 23 Dec 2026 05:12:07 +0000"
+      "link": "https://www.dr.dk/nyheder/regionale/midtvest/reels/ketty-har-lavet-sproed-svaer-i-37-aar-saadan-goer-hun",
+      "pubDate": "Thu, 24 Dec 2026 06:00:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Ikea beklager datal?k i mail til danske kunder",
-      "title_en": "Ikea apologizes for data leak in email to Danish customers",
-      "summary_da": "Hackere fik adgang til data om kunder, der har anmeldt Ikea-produkter. Betalingsoplysninger er ikke ber?rt.",
-      "summary_en": "Hackers gained access to data about customers who have reviewed Ikea products. Payment information was not affected.",
-      "link": "https://www.dr.dk/nyheder/indland/ikea-beklager-datalaek-i-mail-til-danske-kunder",
-      "pubDate": "Wed, 23 Dec 2026 04:16:19 GMT"
+      "title_da": "Max og andre foretr?kker juleshopping i sidste sekund",
+      "title_en": "Max and others prefer last-minute Christmas shopping",
+      "summary_da": "",
+      "summary_en": "",
+      "link": "https://www.dr.dk/nyheder/indland/reels/max-og-andre-foretraekker-juleshopping-i-sidste-sekund",
+      "pubDate": "Wed, 23 Dec 2026 21:05:37 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Omkring 16.000 Volkswagen-biler tilbagekaldes",
-      "title_en": "Around 16,000 Volkswagen cars are being recalled",
-      "summary_da": "Fejl i airbaggen kan slynge metaldele ind i kabinen.",
-      "summary_en": "Airbag failure can throw metal parts into the passenger compartment.",
-      "link": "https://www.dr.dk/nyheder/indland/omkring-16-000-volkswagen-biler-tilbagekaldes",
-      "pubDate": "Tue, 22 Dec 2026 20:00:23 GMT"
+      "title_da": "Tre alternative ting, du kan lave juleaften",
+      "title_en": "Three alternative things you can do on Christmas Eve",
+      "summary_da": "Hvad skal juleaften g? med? Her er tre alternative id?er til den 24. december, hvis du vil pr?ve noget andet.",
+      "summary_en": "What to wear on Christmas Eve? Here are three alternative ideas for December 24th if you want to try something different.",
+      "link": "https://www.dr.dk/nyheder/indland/tre-alternative-ting-du-kan-lave-juleaften",
+      "pubDate": "Wed, 23 Dec 2026 19:12:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Gr?nland forberedte sig p? det v?rste: Nu rammer scenarierne amerikanske forsider",
-      "title_en": "Greenland prepared for the worst: Now the scenarios are hitting American front pages",
-      "summary_da": "Dansk ekspert forst?r den gr?nlandske bekymring, men forklarer ogs?, hvorfor regeringens worst-case-scenario ikke var sandsynligt.",
-      "summary_en": "Danish expert understands Greenland's concern, but also explains why the government's worst-case scenario was unlikely.",
-      "link": "https://www.dr.dk/nyheder/indland/groenland/groenland-forberedte-sig-paa-det-vaerste-nu-rammer-scenarierne-amerikanske-forsider",
-      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT"
+      "title_da": "Julegudstjeneste allerede i dag kan v?re en god l?sning for skilsmissefamilier",
+      "title_en": "Christmas service today can be a good solution for divorcing families",
+      "summary_da": "I dag ?bner kirken d?ren for b?rn, der holder jul flere gange.",
+      "summary_en": "Today, the church opens its doors to children who celebrate Christmas multiple times.",
+      "link": "https://www.dr.dk/nyheder/indland/julegudstjeneste-allerede-i-dag-kan-vaere-en-god-loesning-skilsmissefamilier",
+      "pubDate": "Wed, 23 Dec 2026 18:33:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Der fyres af i b?de land og by, selvom det er ulovligt",
-      "title_en": "Firing is taking place in both the countryside and the city, even though it is illegal",
-      "summary_da": "Midt- og Vestsj?llands Politi f?r masser af anmeldelser om affyring af fyrv?rkeri, selvom der f?rst m? skydes af nyt?rsaften",
-      "summary_en": "The Mid- and West Zealand Police receive lots of reports about setting off fireworks, even though they are only allowed to be set off on New Year's Eve.",
-      "link": "https://www.dr.dk/nyheder/indland/der-fyres-af-i-baade-land-og-selvom-det-er-ulovligt",
-      "pubDate": "Tue, 22 Dec 2026 17:10:58 GMT"
+      "title_da": "Debat i studiet: Julem?nd rygende uenige",
+      "title_en": "Debate in the studio: Santas disagree vehemently",
+      "summary_da": "",
+      "summary_en": "",
+      "link": "https://www.dr.dk/nyheder/indland/reels/debat-i-studiet-julemaend-rygende-uenige",
+      "pubDate": "Wed, 23 Dec 2026 17:42:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Kongehuset har ?ndret planer for juleturen",
-      "title_en": "The Royal Family has changed plans for the Christmas trip",
-      "summary_da": "De holder stadig p? Marselisborg Slot i Aarhus.",
-      "summary_en": "They are still at Marselisborg Castle in Aarhus.",
-      "link": "https://www.dr.dk/nyheder/indland/kongehuset-har-aendret-planer-juleturen",
-      "pubDate": "Tue, 22 Dec 2026 16:46:27 GMT"
+      "title_da": "Efter flere ?rs nedgang stiger antallet af indbrud igen",
+      "title_en": "After several years of decline, the number of burglaries is increasing again",
+      "summary_da": "I ?r har der frem til 18. december v?ret 16.413 indbrud i private boliger. I hele 2025 var det 15.906.",
+      "summary_en": "This year, up to December 18, there have been 16,413 burglaries in private homes. In all of 2025, there were 15,906.",
+      "link": "https://www.dr.dk/nyheder/indland/efter-flere-aars-nedgang-stiger-antallet-af-indbrud-igen",
+      "pubDate": "Wed, 23 Dec 2026 17:31:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "De bor oven p? en gammel losseplads - nu vil de have tre millioner af kommunen",
+      "title_en": "They live on top of an old landfill - now they want three million from the municipality",
+      "summary_da": "Fem husejere g?r nu rettens vej for at f? erstatning af kommune.",
+      "summary_en": "Five homeowners are now going to court to receive compensation from the municipality.",
+      "link": "https://www.dr.dk/nyheder/indland/de-bor-oven-paa-en-gammel-losseplads-nu-vil-de-have-tre-millioner-af-kommunen",
+      "pubDate": "Wed, 23 Dec 2026 17:22:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Gr?nlands h?ndboldkvinder f?r heltemodtagelse efter USA-sejr",
+      "title_en": "Greenland's handball team receives hero's welcome after USA victory",
+      "summary_da": "",
+      "summary_en": "",
+      "link": "https://www.dr.dk/nyheder/indland/reels/groenlands-haandboldkvinder-faar-heltemodtagelse-efter-usa-sejr",
+      "pubDate": "Wed, 23 Dec 2026 16:28:01 GMT"
     }
   ]
 }
