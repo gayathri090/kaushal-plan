@@ -1,7 +1,79 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T07:42:08.320Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:42:03.786Z",
   "items": [
+    {
+      "source": "DR Indland",
+      "title_da": "13.200 gange om ?ret f?r politikreds opkald om en s?rlig type borger",
+      "title_en": "13,200 times a year, police districts receive calls about a specific type of citizen",
+      "summary_da": "Politiet fort?ller, at de ofte ser gengangere blandt de psykisk s?rbare borgere, som de m? h?ndtere.",
+      "summary_en": "The police say that they often see repeat offenders among the mentally vulnerable citizens that they have to deal with.",
+      "link": "https://www.dr.dk/nyheder/indland/13-200-gange-om-aaret-faar-politikreds-opkald-om-en-saerlig-type-borger",
+      "pubDate": "Fri, 25 Dec 2026 07:13:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "?Forventer man, at vi holder ?bent??: Apotekerne mangler plan for, hvad de skal g?re i en krise",
+      "title_en": "'Are we expected to stay open?': Pharmacies lack a plan for what to do in a crisis",
+      "summary_da": "I sidste ende er det borgernes helbred, der er p? spil, lyder det fra Danmarks Apotekerforening.",
+      "summary_en": "Ultimately, it is the health of citizens that is at stake, says the Danish Pharmacists' Association.",
+      "link": "https://www.dr.dk/nyheder/indland/forventer-man-vi-holder-aabent-apotekerne-mangler-plan-hvad-de-skal-goere-i-en-krise",
+      "pubDate": "Fri, 25 Dec 2026 06:15:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Se billederne: Julemanden er ankommet til Gr?nland",
+      "title_en": "See the photos: Santa Claus has arrived in Greenland",
+      "summary_da": "",
+      "summary_en": "",
+      "link": "https://www.dr.dk/nyheder/indland/reels/se-billederne-julemanden-er-ankommet-til-groenland",
+      "pubDate": "Thu, 24 Dec 2026 15:53:19 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Se billederne: Dronning Margrethe med til julegudstjeneste",
+      "title_en": "See the photos: Queen Margrethe attends Christmas service",
+      "summary_da": "Kongefamilien deltager i juleaftensgudstjeneste i Aarhus Domkirke. De holder jul p? Marselisborg Slot.",
+      "summary_en": "The Royal Family attends Christmas Eve service in Aarhus Cathedral. They celebrate Christmas at Marselisborg Castle.",
+      "link": "https://www.dr.dk/nyheder/indland/se-billederne-dronning-margrethe-med-til-julegudstjeneste",
+      "pubDate": "Thu, 24 Dec 2026 15:32:03 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Partier i skarp kritik af borgmester - syv b?rn er startet i uf?rdig b?rnehave",
+      "title_en": "Parties sharply criticize mayor - seven children have started in unfinished kindergarten",
+      "summary_da": "Tre partier retter kritik af borgmesteren i Solr?d Kommune.",
+      "summary_en": "Three parties criticize the mayor of Solr?d Municipality.",
+      "link": "https://www.dr.dk/nyheder/indland/partier-i-skarp-kritik-af-borgmester-syv-boern-er-startet-i-ufaerdig-boernehave",
+      "pubDate": "Thu, 24 Dec 2026 15:23:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Hvad taler du helst ikke om rundt om julebordet?",
+      "title_en": "What would you rather not talk about around the Christmas table?",
+      "summary_da": "",
+      "summary_en": "",
+      "link": "https://www.dr.dk/nyheder/indland/reels/hvad-taler-du-helst-ikke-om-rundt-om-julebordet",
+      "pubDate": "Thu, 24 Dec 2026 14:02:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Christina og hendes mand holder anderledes jul: I ?r st?r andre for stegen og opvasken",
+      "title_en": "Christina and her husband are celebrating Christmas differently: This year, others are doing the roasting and washing up",
+      "summary_da": "Parret dropper pligterne og tager i stedet p? hotel, hvor der venter julehygge og julemenu uden alle forberedelserne.",
+      "summary_en": "The couple skips their duties and instead goes to a hotel, where Christmas cheer and a Christmas menu await without all the preparations.",
+      "link": "https://www.dr.dk/nyheder/indland/christina-og-hendes-mand-holder-anderledes-jul-i-aar-staar-andre-stegen-og-opvasken",
+      "pubDate": "Thu, 24 Dec 2026 11:04:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Julen reddet p? plejehjem: Efter sygdomsudbrud m? beboerne alligevel f? bes?g",
+      "title_en": "Christmas saved at nursing home: After outbreak of illness, residents are still allowed to have visitors",
+      "summary_da": "Et udbrud af roskildesyge p? et plejehjem p? L?s? er under kontrol, og p?r?rende m? igen komme p? bes?g.",
+      "summary_en": "An outbreak of Roskilde disease at a nursing home on L?s? is under control, and relatives are allowed to visit again.",
+      "link": "https://www.dr.dk/nyheder/indland/julen-reddet-paa-plejehjem-efter-sygdomsudbrud-maa-beboerne-alligevel-faa-besoeg",
+      "pubDate": "Thu, 24 Dec 2026 09:25:25 GMT"
+    },
     {
       "source": "The Copenhagen Post",
       "title_da": "Rusland rapporterer om angreb efter julev?benhvilen begynder",
@@ -73,78 +145,6 @@
       "summary_en": "Many Danes will have the opportunity to go for a walk in dry weather before dinner is eaten and dancing around the Christmas tree takes place. Says Kasper Bonde Niebe, duty meteorologist from the Danish Meteorological Institute (DMI), Thursday morning. ? One can just take a look at the weather radar and see if there [?]",
       "link": "https://cphpost.dk/2026-12-24/news/round-up/dmi-most-get-a-dry-walk-before-christmas-dinner/",
       "pubDate": "Thu, 24 Dec 2026 06:27:55 +0000"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Ketty har lavet spr?d sv?r i 37 ?r: S?dan g?r hun",
-      "title_en": "Ketty has been making crispy skin for 37 years: Here's how she does it",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/regionale/midtvest/reels/ketty-har-lavet-sproed-svaer-i-37-aar-saadan-goer-hun",
-      "pubDate": "Thu, 24 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Max og andre foretr?kker juleshopping i sidste sekund",
-      "title_en": "Max and others prefer last-minute Christmas shopping",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/max-og-andre-foretraekker-juleshopping-i-sidste-sekund",
-      "pubDate": "Wed, 23 Dec 2026 21:05:37 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Tre alternative ting, du kan lave juleaften",
-      "title_en": "Three alternative things you can do on Christmas Eve",
-      "summary_da": "Hvad skal juleaften g? med? Her er tre alternative id?er til den 24. december, hvis du vil pr?ve noget andet.",
-      "summary_en": "What to wear on Christmas Eve? Here are three alternative ideas for December 24th if you want to try something different.",
-      "link": "https://www.dr.dk/nyheder/indland/tre-alternative-ting-du-kan-lave-juleaften",
-      "pubDate": "Wed, 23 Dec 2026 19:12:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Julegudstjeneste allerede i dag kan v?re en god l?sning for skilsmissefamilier",
-      "title_en": "Christmas service today can be a good solution for divorcing families",
-      "summary_da": "I dag ?bner kirken d?ren for b?rn, der holder jul flere gange.",
-      "summary_en": "Today, the church opens its doors to children who celebrate Christmas multiple times.",
-      "link": "https://www.dr.dk/nyheder/indland/julegudstjeneste-allerede-i-dag-kan-vaere-en-god-loesning-skilsmissefamilier",
-      "pubDate": "Wed, 23 Dec 2026 18:33:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Debat i studiet: Julem?nd rygende uenige",
-      "title_en": "Debate in the studio: Santas disagree vehemently",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/debat-i-studiet-julemaend-rygende-uenige",
-      "pubDate": "Wed, 23 Dec 2026 17:42:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Efter flere ?rs nedgang stiger antallet af indbrud igen",
-      "title_en": "After several years of decline, the number of burglaries is increasing again",
-      "summary_da": "I ?r har der frem til 18. december v?ret 16.413 indbrud i private boliger. I hele 2025 var det 15.906.",
-      "summary_en": "This year, up to December 18, there have been 16,413 burglaries in private homes. In all of 2025, there were 15,906.",
-      "link": "https://www.dr.dk/nyheder/indland/efter-flere-aars-nedgang-stiger-antallet-af-indbrud-igen",
-      "pubDate": "Wed, 23 Dec 2026 17:31:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "De bor oven p? en gammel losseplads - nu vil de have tre millioner af kommunen",
-      "title_en": "They live on top of an old landfill - now they want three million from the municipality",
-      "summary_da": "Fem husejere g?r nu rettens vej for at f? erstatning af kommune.",
-      "summary_en": "Five homeowners are now going to court to receive compensation from the municipality.",
-      "link": "https://www.dr.dk/nyheder/indland/de-bor-oven-paa-en-gammel-losseplads-nu-vil-de-have-tre-millioner-af-kommunen",
-      "pubDate": "Wed, 23 Dec 2026 17:22:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Gr?nlands h?ndboldkvinder f?r heltemodtagelse efter USA-sejr",
-      "title_en": "Greenland's handball team receives hero's welcome after USA victory",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/groenlands-haandboldkvinder-faar-heltemodtagelse-efter-usa-sejr",
-      "pubDate": "Wed, 23 Dec 2026 16:28:01 GMT"
     }
   ]
 }
