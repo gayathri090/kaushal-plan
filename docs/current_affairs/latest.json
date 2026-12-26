@@ -1,78 +1,105 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T07:42:03.786Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T07:42:11.887Z",
   "items": [
     {
       "source": "DR Indland",
-      "title_da": "13.200 gange om ?ret f?r politikreds opkald om en s?rlig type borger",
-      "title_en": "13,200 times a year, police districts receive calls about a specific type of citizen",
-      "summary_da": "Politiet fort?ller, at de ofte ser gengangere blandt de psykisk s?rbare borgere, som de m? h?ndtere.",
-      "summary_en": "The police say that they often see repeat offenders among the mentally vulnerable citizens that they have to deal with.",
-      "link": "https://www.dr.dk/nyheder/indland/13-200-gange-om-aaret-faar-politikreds-opkald-om-en-saerlig-type-borger",
-      "pubDate": "Fri, 25 Dec 2026 07:13:00 GMT"
+      "title_da": "Der er 'stort set ingen dokumenterede terapiformer' til personer med autisme. Dansk studie har m?ske en l?sning",
+      "title_en": "There are 'virtually no documented therapies' for people with autism. Danish study may have a solution",
+      "summary_da": "Dansk studie er \"det st?rste af sin art i verden\", og resultaterne er lovende, fort?ller forskningsleder.",
+      "summary_en": "The Danish study is \"the largest of its kind in the world,\" and the results are promising, says the research leader.",
+      "link": "https://www.dr.dk/nyheder/indland/der-er-stort-set-ingen-dokumenterede-terapiformer-til-personer-med-autisme-dansk-studie-har-maaske",
+      "pubDate": "Sat, 26 Dec 2026 06:28:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "?Forventer man, at vi holder ?bent??: Apotekerne mangler plan for, hvad de skal g?re i en krise",
-      "title_en": "'Are we expected to stay open?': Pharmacies lack a plan for what to do in a crisis",
-      "summary_da": "I sidste ende er det borgernes helbred, der er p? spil, lyder det fra Danmarks Apotekerforening.",
-      "summary_en": "Ultimately, it is the health of citizens that is at stake, says the Danish Pharmacists' Association.",
-      "link": "https://www.dr.dk/nyheder/indland/forventer-man-vi-holder-aabent-apotekerne-mangler-plan-hvad-de-skal-goere-i-en-krise",
-      "pubDate": "Fri, 25 Dec 2026 06:15:00 GMT"
+      "title_da": "Syv teenagere kv?stet efter at have p?k?rt et hus i N?stved",
+      "title_en": "Seven teenagers injured after crashing into a house in N?stved",
+      "summary_da": "En af de tilskadekomne er indlagt i kritisk tilstand.",
+      "summary_en": "One of the injured is hospitalized in critical condition.",
+      "link": "https://www.dr.dk/nyheder/indland/syv-personer-kvaestet-efter-paakoersel-af-hus-i-naestved",
+      "pubDate": "Sat, 26 Dec 2026 04:28:53 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Se billederne: Julemanden er ankommet til Gr?nland",
-      "title_en": "See the photos: Santa Claus has arrived in Greenland",
+      "title_da": "Stor risiko for k? i dag: Disse tidsrum b?r du undg?",
+      "title_en": "High risk of queues today: You should avoid these times",
+      "summary_da": "2. juledag er en af ?rets helt store transportdage. F? et overblik over tr?ngslen her.",
+      "summary_en": "Boxing Day is one of the biggest transport days of the year. Get an overview of the congestion here.",
+      "link": "https://www.dr.dk/nyheder/indland/stor-risiko-koe-i-dag-disse-tidsrum-du-boer-undgaa",
+      "pubDate": "Sat, 26 Dec 2026 04:07:59 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Skal dit barn i byen i aften? I julen er der f?rre til at passe p? de fulde unge",
+      "title_en": "Is your child going out tonight? During Christmas there are fewer people to look after drunk teenagers",
+      "summary_da": "Den 25. december er en af ?rets st?rste aftener i nattelivet. Men julen er samtidig den periode, hvor Natteravnene har f?rrest frivillige p? gaden.",
+      "summary_en": "December 25th is one of the biggest nights of the year in nightlife. But Christmas is also the period when the Night Ravens have the fewest volunteers on the streets.",
+      "link": "https://www.dr.dk/nyheder/indland/skal-dit-barn-i-byen-i-aften-i-julen-er-der-faerre-til-passe-paa-de-fulde-unge",
+      "pubDate": "Fri, 25 Dec 2026 16:20:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Minister: Danmark ville ogs? kunne skyde et russisk missil ned",
+      "title_en": "Minister: Denmark would also be able to shoot down a Russian missile",
+      "summary_da": "Hvis et russisk missil var p? vej mod Danmark, ville vi v?re i stand til at neutralisere det, understreger forsvarsministeren.",
+      "summary_en": "If a Russian missile were heading towards Denmark, we would be able to neutralize it, the Minister of Defense emphasizes.",
+      "link": "https://www.dr.dk/nyheder/indland/minister-danmark-ville-ogsaa-kunne-skyde-et-russisk-missil-ned",
+      "pubDate": "Fri, 25 Dec 2026 15:34:26 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Hus i landsby var proppet med tyvekoster",
+      "title_en": "House in village was stuffed with loot",
+      "summary_da": "N?gle hos anholdte f?rte politiet p? sporet af lager i nordvestjysk landsby. I alt er fire personer f?ngslet.",
+      "summary_en": "Keys found on arrested person led police to warehouse in northwest Jutland village. A total of four people have been arrested.",
+      "link": "https://www.dr.dk/nyheder/indland/hus-i-landsby-var-proppet-med-tyvekoster",
+      "pubDate": "Fri, 25 Dec 2026 14:55:03 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Der er stadig lang ventetid p? akuttelefonen: Region kommer med opfordring",
+      "title_en": "There are still long waits on the emergency phone: Region issues a call",
+      "summary_da": "Fredag aften er ventetiden over en halv time. Lige nu er der mange, der er smittet med influenza og covid-19.",
+      "summary_en": "On Friday evening, the wait is over half an hour. Right now, many people are infected with the flu and Covid-19.",
+      "link": "https://www.dr.dk/nyheder/indland/knap-en-times-ventetid-hos-akuttelefon-kommer-med-opfordring",
+      "pubDate": "Fri, 25 Dec 2026 14:31:21 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "P? Vesterbro ser Kenneth 'psykisk sygdom hver dag'",
+      "title_en": "In Vesterbro, Kenneth sees 'mental illness every day'",
       "summary_da": "",
       "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/se-billederne-julemanden-er-ankommet-til-groenland",
-      "pubDate": "Thu, 24 Dec 2026 15:53:19 GMT"
+      "link": "https://www.dr.dk/nyheder/indland/reels/paa-vesterbro-ser-kenneth-psykisk-sygdom-hver-dag",
+      "pubDate": "Fri, 25 Dec 2026 14:02:00 GMT"
     },
     {
-      "source": "DR Indland",
-      "title_da": "Se billederne: Dronning Margrethe med til julegudstjeneste",
-      "title_en": "See the photos: Queen Margrethe attends Christmas service",
-      "summary_da": "Kongefamilien deltager i juleaftensgudstjeneste i Aarhus Domkirke. De holder jul p? Marselisborg Slot.",
-      "summary_en": "The Royal Family attends Christmas Eve service in Aarhus Cathedral. They celebrate Christmas at Marselisborg Castle.",
-      "link": "https://www.dr.dk/nyheder/indland/se-billederne-dronning-margrethe-med-til-julegudstjeneste",
-      "pubDate": "Thu, 24 Dec 2026 15:32:03 GMT"
+      "source": "The Copenhagen Post",
+      "title_da": "Julerester ?ger Danmarks produktion af gr?n gas",
+      "title_en": "Christmas leftovers boost Denmark?s green gas production",
+      "summary_da": "Rester af and, fl?skesteg og sovs er med til at ?ge biogasproduktionen fra madaffald med op til 60 procent efter jul. Danmarks traditionelle julemiddag er ikke kun en festlig fork?lelse. Den giver ogs? et s?sonbestemt boost til landets vedvarende energiproduktion. If?lge brancheforeningen Biogas Danmark genererer madaffald fra juletiden [?]",
+      "summary_en": "Leftover duck, roast pork and gravy help increase biogas production from food waste by up to 60 percent after Christmas. Denmark?s traditional Christmas dinner is not only a festive indulgence. It also provides a seasonal boost to the country?s renewable energy production. According to industry association Biogas Danmark, food waste from the Christmas period generates [?]",
+      "link": "https://cphpost.dk/2026-12-25/news/round-up/christmas-leftovers-boost-denmarks-green-gas-production/",
+      "pubDate": "Fri, 25 Dec 2026 08:49:26 +0000"
     },
     {
-      "source": "DR Indland",
-      "title_da": "Partier i skarp kritik af borgmester - syv b?rn er startet i uf?rdig b?rnehave",
-      "title_en": "Parties sharply criticize mayor - seven children have started in unfinished kindergarten",
-      "summary_da": "Tre partier retter kritik af borgmesteren i Solr?d Kommune.",
-      "summary_en": "Three parties criticize the mayor of Solr?d Municipality.",
-      "link": "https://www.dr.dk/nyheder/indland/partier-i-skarp-kritik-af-borgmester-syv-boern-er-startet-i-ufaerdig-boernehave",
-      "pubDate": "Thu, 24 Dec 2026 15:23:00 GMT"
+      "source": "The Copenhagen Post",
+      "title_da": "Solen vender m?ske tilbage s?ndag efter gr? juledage",
+      "title_en": "Sun may return Sunday after gray Christmas days",
+      "summary_da": "Weekenden starter med gr?t og t?get vejr, men s?ndag er der chance for, at solen kommer frem. Det oplyser Jens Lindskjold, vagthavende meteorolog ved Danmarks Meteorologiske Institut (DMI), tidligt fredag ??morgen. ? De fleste steder er vi v?gnet op til en meget gr? juledag, siger han. ? [?]",
+      "summary_en": "The weekend begins with gray and foggy weather, but on Sunday there is a chance that the sun will come out. This is stated by Jens Lindskjold, duty meteorologist at the Danish Meteorological Institute (DMI), early Friday morning. ? In most places, we have woken up to a very gray Christmas Day, he says. ? [?]",
+      "link": "https://cphpost.dk/2026-12-25/news/round-up/sun-may-return-sunday-after-gray-christmas-days/",
+      "pubDate": "Fri, 25 Dec 2026 08:49:23 +0000"
     },
     {
-      "source": "DR Indland",
-      "title_da": "Hvad taler du helst ikke om rundt om julebordet?",
-      "title_en": "What would you rather not talk about around the Christmas table?",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/hvad-taler-du-helst-ikke-om-rundt-om-julebordet",
-      "pubDate": "Thu, 24 Dec 2026 14:02:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Christina og hendes mand holder anderledes jul: I ?r st?r andre for stegen og opvasken",
-      "title_en": "Christina and her husband are celebrating Christmas differently: This year, others are doing the roasting and washing up",
-      "summary_da": "Parret dropper pligterne og tager i stedet p? hotel, hvor der venter julehygge og julemenu uden alle forberedelserne.",
-      "summary_en": "The couple skips their duties and instead goes to a hotel, where Christmas cheer and a Christmas menu await without all the preparations.",
-      "link": "https://www.dr.dk/nyheder/indland/christina-og-hendes-mand-holder-anderledes-jul-i-aar-staar-andre-stegen-og-opvasken",
-      "pubDate": "Thu, 24 Dec 2026 11:04:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Julen reddet p? plejehjem: Efter sygdomsudbrud m? beboerne alligevel f? bes?g",
-      "title_en": "Christmas saved at nursing home: After outbreak of illness, residents are still allowed to have visitors",
-      "summary_da": "Et udbrud af roskildesyge p? et plejehjem p? L?s? er under kontrol, og p?r?rende m? igen komme p? bes?g.",
-      "summary_en": "An outbreak of Roskilde disease at a nursing home on L?s? is under control, and relatives are allowed to visit again.",
-      "link": "https://www.dr.dk/nyheder/indland/julen-reddet-paa-plejehjem-efter-sygdomsudbrud-maa-beboerne-alligevel-faa-besoeg",
-      "pubDate": "Thu, 24 Dec 2026 09:25:25 GMT"
+      "source": "The Copenhagen Post",
+      "title_da": "Danske apoteker advarer om, at de ikke er forberedte p? l?ngere str?mafbrydelser.",
+      "title_en": "Danish pharmacies warn they are unprepared for prolonged power outages",
+      "summary_da": "Mens de danske myndigheder r?der husstande til at have essentiel medicin p? lager, siger apotekerne, at de mangler en national beredskabsplan for at sikre adgang til medicin under en langvarig krise. Danske apoteker er ikke tilstr?kkeligt forberedte til at fungere, hvis landet oplever et str?mafbrydelse, der varer flere dage, if?lge Apotekerforeningen. I en samtale med [?]",
+      "summary_en": "While Danish authorities advise households to keep essential medication in reserve, pharmacies say they lack a national emergency plan to ensure access to medicine during a prolonged crisis. Danish pharmacies are not adequately prepared to operate if the country experiences a power outage lasting several days, according to the Association of Danish Pharmacies. Speaking to [?]",
+      "link": "https://cphpost.dk/2026-12-25/news/round-up/danish-pharmacies-warn-they-are-unprepared-for-prolonged-power-outages/",
+      "pubDate": "Fri, 25 Dec 2026 08:49:11 +0000"
     },
     {
       "source": "The Copenhagen Post",
@@ -118,33 +145,6 @@
       "summary_en": "Denmark has the highest expected Christmas church attendance among Protestant countries in Europe, according to a new survey.",
       "link": "https://cphpost.dk/2026-12-24/news/one-in-four-danes-plans-to-go-to-church-this-christmas-2/",
       "pubDate": "Thu, 24 Dec 2026 06:46:07 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "IT-leverand?rbrud rammer 32.000 kunder p? Sunset Boulevard",
-      "title_en": "IT vendor breach hits 32,000 Sunset Boulevard customers",
-      "summary_da": "Hackere har f?et adgang til data om omkring 32.000 kunder hos den danskejede fastfoodk?de Sunset Boulevard. Sikkerhedsbruddet fandt sted hos fastfoodk?dens IT-leverand?r, Sprinting Software. Det drejer sig prim?rt om navne, e-mailadresser, telefonnumre og oplysninger om kunders medlemskab af fordels- og loyalitetsprogrammer. Ingen kreditkortoplysninger eller betalingsoplysninger [?]",
-      "summary_en": "Hackers have gained access to data about around 32,000 customers at the Danish-owned fast food chain Sunset Boulevard. The security breach occurred at the fast food chain?s IT provider, Sprinting Software. This primarily concerns names, email addresses, phone numbers, and information about customers? membership in benefit and loyalty programs. No credit card information or payment [?]",
-      "link": "https://cphpost.dk/2026-12-24/news/round-up/it-vendor-breach-hits-32000-sunset-boulevard-customers/",
-      "pubDate": "Thu, 24 Dec 2026 06:28:02 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Det koster kun 6,70 kr. at stege juleanden i ?r.",
-      "title_en": "Roasting the Christmas duck costs just DKK 6.70 this year",
-      "summary_da": "Bl?sende vejr og en betydelig reduktion af elafgiften g?r det billigere at lave julemiddag end i tidligere ?r. Hvis du laver en traditionel dansk julemiddag i dag, vil mindst ?n udgift v?re lavere end sidste ?r: den str?m, der er n?dvendig for at stege anden. If?lge energibrancheorganisationen [?]",
-      "summary_en": "Windy weather and a significant reduction in Denmark?s electricity tax are making it cheaper to prepare Christmas dinner than in previous years. If you are preparing a traditional Danish Christmas dinner today, at least one expense will be lower than last year: the electricity needed to roast the duck. According to the energy industry organisation [?]",
-      "link": "https://cphpost.dk/2026-12-24/news/round-up/roasting-the-christmas-duck-costs-just-dkk-6-70-this-year/",
-      "pubDate": "Thu, 24 Dec 2026 06:27:59 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "DMI: De fleste f?r en t?r g?tur f?r julemiddagen",
-      "title_en": "DMI: Most get a dry walk before Christmas dinner",
-      "summary_da": "Mange danskere f?r mulighed for at g? en tur i t?rvejr, inden aftensmaden spises, og der danses om juletr?et. Det siger Kasper Bonde Niebe, vagthavende meteorolog fra Danmarks Meteorologiske Institut (DMI), torsdag morgen. ? Man kan bare tage et kig p? vejrradaren og se, om der [?]",
-      "summary_en": "Many Danes will have the opportunity to go for a walk in dry weather before dinner is eaten and dancing around the Christmas tree takes place. Says Kasper Bonde Niebe, duty meteorologist from the Danish Meteorological Institute (DMI), Thursday morning. ? One can just take a look at the weather radar and see if there [?]",
-      "link": "https://cphpost.dk/2026-12-24/news/round-up/dmi-most-get-a-dry-walk-before-christmas-dinner/",
-      "pubDate": "Thu, 24 Dec 2026 06:27:55 +0000"
     }
   ]
 }
