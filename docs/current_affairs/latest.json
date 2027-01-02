@@ -1,51 +1,123 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T07:42:05.914Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T07:42:08.549Z",
   "items": [
     {
-      "source": "DR Indland",
-      "title_da": "18 ?jenskader nyt?rsnat - langt de fleste havde ikke beskyttelsesbriller",
-      "title_en": "18 eye injuries on New Year's Eve - the vast majority were not wearing protective glasses",
-      "summary_da": "Syv af de 18 patienter har f?et synstruende ?jenskader.",
-      "summary_en": "Seven of the 18 patients have suffered sight-threatening eye injuries.",
-      "link": "https://www.dr.dk/nyheder/indland/18-oejenskader-nytaarsnat-langt-de-fleste-havde-ikke-beskyttelsesbriller",
-      "pubDate": "Fri, 01 Jan 2027 07:27:31 GMT"
+      "source": "The Copenhagen Post",
+      "title_da": "Minister: Kioskinspektioner afsl?rer grotesk svindel",
+      "title_en": "Minister: Kiosk inspections reveal grotesque fraud",
+      "summary_da": "Salg af stoffer, r?den mad, mistanke om skattesvig og ulovlig indkvartering var blandt fundene under seks st?rre inspektioner over hele Danmark i 2026. If?lge Skatte- og V?kstministeriet afd?kkede de danske myndigheder uregelm?ssigheder eller overtr?delser i 128 af de 144 kiosker og kiosker, der blev inspiceret under m?lrettede inspektioner i 2026. Resultaterne omfattede [?]",
+      "summary_en": "Drug sales, rotten food, suspected tax fraud and illegal accommodation were among the findings during six major inspection operations across Denmark in 2026. Danish authorities uncovered irregularities or violations in 128 of the 144 kiosks and convenience stores inspected during targeted operations in 2026, according to the Ministry of Taxation and Growth. The findings included [?]",
+      "link": "https://cphpost.dk/2027-01-02/news/round-up/minister-kiosk-inspections-reveal-grotesque-fraud/",
+      "pubDate": "Sat, 02 Jan 2027 07:16:12 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "36 kompenseret for ?jensygdom efter brug af Novo-l?gemidler",
+      "title_en": "36 compensated for eye disease after Novo drug use",
+      "summary_da": "Et stigende antal patienter skal modtage erstatning for den alvorlige ?jensygdom Naion som f?lge af brugen af ??Novo-l?gemidlerne Wegovy og Ozempic. 95 personer har ans?gt om erstatning for sygdommen, mens 36 indtil videre har modtaget erstatning. Dette fremg?r af en oversigt, som Patienterstatningen, der er ansvarlig for at afg?re [?]",
+      "summary_en": "An increasing number of patients are to receive compensation for the serious eye disease Naion as a result of using the Novo drugs Wegovy and Ozempic. 95 people have applied for compensation for the disease, while 36 have received compensation so far. This appears from an overview that Patienterstatningen, which is responsible for deciding the [?]",
+      "link": "https://cphpost.dk/2027-01-02/news/round-up/36-compensated-for-eye-disease-after-novo-drug-use/",
+      "pubDate": "Sat, 02 Jan 2027 07:16:08 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "97 procent af nye biler k?bt af private k?bere i Danmark er elektriske",
+      "title_en": "97 percent of new cars bought by private buyers in Denmark are electric",
+      "summary_da": "Elbiler tegnede sig for 84 procent af alle nye personbilregistreringer i 2026. En planlagt afgiftsforh?jelse er blevet udskudt til 2028. Danmarks overgang til elektrisk mobilitet accelererede i 2026, hvor mere end otte ud af ti nyregistrerede personbiler var fuldt elektriske. Blandt private k?bere n?ede andelen 97 procent, if?lge [?]",
+      "summary_en": "Electric vehicles accounted for 84 percent of all new passenger car registrations in 2026. A planned tax increase has been postponed until 2028. Denmark?s transition to electric mobility accelerated in 2026, with more than eight out of ten newly registered passenger cars being fully electric. Among private buyers, the share reached 97 percent, according to [?]",
+      "link": "https://cphpost.dk/2027-01-02/news/round-up/97-percent-of-new-cars-bought-by-private-buyers-in-denmark-are-electric/",
+      "pubDate": "Sat, 02 Jan 2027 07:15:58 +0000"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Danmark-Tyskland f?rge bliver elektrisk efter opgradering for 200 millioner kroner",
+      "title_en": "Denmark?Germany ferry goes electric after DKK 200 million upgrade",
+      "summary_da": "Scandlines s?tter en af ??sine fire f?rger p? ruten R?dby-Puttgarden i drift igen med batteridrevet teknologi og opgraderede passagerfaciliteter. Rejsende mellem Danmark og Tyskland vil snart kunne krydse Femern B?lt med en f?rge, der hovedsageligt drives af elektricitet. M/F Schleswig-Holstein vender tilbage til drift l?rdag den 2. januar efter en [?]",
+      "summary_en": "Scandlines is bringing one of its four ferries on the R?dby?Puttgarden route back into service with battery-powered technology and upgraded passenger facilities. Travellers between Denmark and Germany will soon be able to cross the Fehmarn Belt on a ferry powered largely by electricity. The M/F Schleswig-Holstein returns to service on Saturday, January 2, following an [?]",
+      "link": "https://cphpost.dk/2027-01-02/news/round-up/denmark-germany-ferry-goes-electric-after-dkk-200-million-upgrade/",
+      "pubDate": "Sat, 02 Jan 2027 07:15:40 +0000"
     },
     {
       "source": "DR Indland",
-      "title_da": "Dreng p? otte ?r har f?et alvorlige skader i ansigtet og mistet flere fingre",
-      "title_en": "Eight-year-old boy suffers serious facial injuries and loses several fingers",
+      "title_da": "Brand p? tankskib er slukket, og bes?tning er i god behold",
+      "title_en": "Fire on tanker extinguished, crew safe",
+      "summary_da": "Politiet ved endnu ikke hvor omfattende skaderne er.",
+      "summary_en": "Police do not yet know the extent of the damage.",
+      "link": "https://www.dr.dk/nyheder/indland/brand-paa-tankskib-er-slukket-og-besaetning-er-i-god-behold",
+      "pubDate": "Sat, 02 Jan 2027 06:22:37 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "L?gerne flytter p? sig",
+      "title_en": "Doctors are moving",
+      "summary_da": "Det er et centralt m?l med den nye mega-region, at l?gerne skal rykke ud af hovedstadsomr?det, og bev?gelsen er allerede i gang.",
+      "summary_en": "A central goal of the new mega-region is to get doctors out of the capital area, and the movement is already underway.",
+      "link": "https://www.dr.dk/nyheder/indland/laegerne-flytter-paa-sig",
+      "pubDate": "Sat, 02 Jan 2027 05:47:00 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Bes?tning evakueret fra br?ndende tankskib ud for Hirtshals",
+      "title_en": "Crew evacuated from burning tanker off Hirtshals",
+      "summary_da": "Et tocifret antal bes?tningsmedlemmer er evakueret fra et skib, der gik i brand 32 kilometer ud for Hirtshals.",
+      "summary_en": "A double-digit number of crew members have been evacuated from a ship that caught fire 32 kilometers off Hirtshals.",
+      "link": "https://www.dr.dk/nyheder/indland/besaetning-evakueret-fra-braendende-tankskib-ud-hirtshals",
+      "pubDate": "Sat, 02 Jan 2027 04:53:51 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Gr?nlands regeringsleder g?r status efter turbulent ?r: Sociale problemer skal adresseres",
+      "title_en": "Greenland's Prime Minister takes stock after turbulent year: Social problems must be addressed",
+      "summary_da": "Jens-Frederik Nielsen benytter sin nyt?rstale til at takke for sammenholdet under krisen med USA og rette fokus mod Gr?nlands sociale udfordringer.",
+      "summary_en": "Jens-Frederik Nielsen uses his New Year's speech to thank for the unity during the crisis with the USA and direct focus on Greenland's social challenges.",
+      "link": "https://www.dr.dk/nyheder/indland/groenland/groenlands-regeringsleder-goer-status-efter-turbulent-aar-sociale-problemer-skal-adresseres",
+      "pubDate": "Fri, 01 Jan 2027 22:08:23 GMT"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "Mette Frederiksen advarer om flere russiske angreb",
+      "title_en": "Mette Frederiksen warns of more Russian attacks",
+      "summary_da": "I sin nyt?rstale siger statsminister Mette Frederiksen, at flere russiske angreb i Europa m? forventes.",
+      "summary_en": "In her New Year's speech, Prime Minister Mette Frederiksen says that more Russian attacks in Europe are to be expected.",
+      "link": "https://www.dr.dk/nyheder/politik/mette-frederiksen-advarer-om-flere-russiske-angreb",
+      "pubDate": "Fri, 01 Jan 2027 18:03:56 GMT"
+    },
+    {
+      "source": "The Copenhagen Post",
+      "title_da": "Den danske statsminister lover udvidelse af velf?rden, strengere immigrationspolitikker og ny teknologiregulering",
+      "title_en": "Danish PM promises welfare expansion, tougher immigration policies and new tech regulation",
+      "summary_da": "I sin nyt?rstale skitserede statsminister Mette Frederiksen regeringens prioriteter for 2027, herunder gratis tandpleje, lavere erhvervsskatter, et nyt udvisningscenter i Rwanda og st?rre demokratisk kontrol over kunstig intelligens. Danmark skal styrke sin velf?rd...",
+      "summary_en": "In her New Year?s address, Prime Minister Mette Frederiksen outlined the government?s priorities for 2027, including free dental care, lower business taxes, a new deportation centre in Rwanda and greater democratic control over artificial intelligence. Denmark must strengthen its welfare...",
+      "link": "https://cphpost.dk/2027-01-01/news/danish-pm-promises-welfare-expansion-tougher-immigration-policies-and-new-tech-regulation-2/",
+      "pubDate": "Fri, 01 Jan 2027 17:54:47 +0000"
+    },
+    {
+      "source": "DR Indland",
+      "title_da": "F?lg med n?r kongeparret inviterer til nyt?rstaffel p? Amalienborg",
+      "title_en": "Follow along as the royal couple invites to a New Year's Eve party at Amalienborg",
       "summary_da": "",
       "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/paa-vej-mod-2027-foelg-med-i-livebloggen?focusId=13133870#liveblog-embed",
-      "pubDate": "Fri, 01 Jan 2027 06:24:54 GMT"
+      "link": "https://www.dr.dk/nyheder/indland/foelg-med-naar-kongeparret-inviterer-til-nytaarstaffel-paa-amalienborg",
+      "pubDate": "Fri, 01 Jan 2027 17:41:56 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "S?dan f?r DR r?dhusklokkerne hjem i din stue",
-      "title_en": "How to get the DR town hall bells into your living room",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/saadan-faar-dr-raadhusklokkerne-hjem-i-din-stue",
-      "pubDate": "Fri, 01 Jan 2027 04:32:46 GMT"
+      "title_da": "Dansk webshop udsat for cyberangreb",
+      "title_en": "Danish webshop exposed to cyberattack",
+      "summary_da": "Kunder hos Cykelgear opfordres til at ?ndre deres adgangskode. Betalingsoplysninger er ikke blevet l?kket.",
+      "summary_en": "Cykelgear customers are encouraged to change their passwords. Payment information has not been leaked.",
+      "link": "https://www.dr.dk/nyheder/indland/dansk-webshop-udsat-cyberangreb",
+      "pubDate": "Fri, 01 Jan 2027 15:50:00 GMT"
     },
     {
       "source": "DR Indland",
-      "title_da": "Se h?jdepunkterne fra kongens tale her",
-      "title_en": "Watch highlights from the King's speech here",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/se-hoejdepunkterne-fra-kongens-tale-her",
-      "pubDate": "Thu, 31 Dec 2026 18:13:25 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Har du ringet til P4 Trafik i ?r?",
-      "title_en": "Have you called P4 Traffic this year?",
-      "summary_da": "Der findes mange ?rsager til, at du m?ske har ringet til trafikradioen, men her kommer redaktionens bud p? en top-5 over de hyppigste grunde.",
-      "summary_en": "There are many reasons why you may have called the traffic radio, but here is the editorial team's take on the top 5 most frequent reasons.",
-      "link": "https://www.dr.dk/nyheder/indland/har-du-ringet-til-p4-trafik-i-aar",
-      "pubDate": "Thu, 31 Dec 2026 17:56:00 GMT"
+      "title_da": "Drop de d?rlige nyt?rsfors?tter: Forskere har fundet ud af, hvad der f?r os til at holde fast",
+      "title_en": "Drop those bad New Year's resolutions: Scientists have figured out what makes us stick to them",
+      "summary_da": "Et nyt svensk studie viser, at over halvdelen af alle med et nyt?rsfors?t lykkes med at holde det.",
+      "summary_en": "A new Swedish study shows that over half of all people with a New Year's resolution succeed in keeping it.",
+      "link": "https://www.dr.dk/nyheder/indland/drop-de-daarlige-nytaarsforsaetter-forskere-har-fundet-ud-af-hvad-der-faar-os-til-holde-fast",
+      "pubDate": "Fri, 01 Jan 2027 15:37:00 GMT"
     },
     {
       "source": "The Copenhagen Post",
@@ -66,33 +138,6 @@
       "pubDate": "Thu, 31 Dec 2026 17:23:04 +0000"
     },
     {
-      "source": "DR Indland",
-      "title_da": "Myndigheder tester for ebola efter d?dsfald i Danmark",
-      "title_en": "Authorities test for Ebola after death in Denmark",
-      "summary_da": "Efter et d?dsfald i Danmark unders?ger myndigheder, om personen kan have v?ret smittet med blandt andet ebola.",
-      "summary_en": "After a death in Denmark, authorities are investigating whether the person may have been infected with, among other things, Ebola.",
-      "link": "https://www.dr.dk/nyheder/indland/myndigheder-tester-ebola-efter-doedsfald-i-danmark",
-      "pubDate": "Thu, 31 Dec 2026 16:41:14 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "B?rnene har ordet: ?Vi kan v?re forbilleder for de voksne?",
-      "title_en": "The children have a say: 'We can be role models for adults'",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/reels/boernene-har-ordet-vi-kan-vaere-forbilleder-de-voksne",
-      "pubDate": "Thu, 31 Dec 2026 16:15:00 GMT"
-    },
-    {
-      "source": "DR Indland",
-      "title_da": "Kong Frederik holder nyt?rstale: F?lg med her",
-      "title_en": "King Frederik gives New Year's speech: Follow here",
-      "summary_da": "",
-      "summary_en": "",
-      "link": "https://www.dr.dk/nyheder/indland/kong-frederik-holder-nytaarstale-foelg-med-her",
-      "pubDate": "Thu, 31 Dec 2026 16:10:05 GMT"
-    },
-    {
       "source": "The Copenhagen Post",
       "title_da": "Pr?sident Xi Jinpings nyt?rshilsen 2027",
       "title_en": "President Xi Jinping?s 2027 New Year Message",
@@ -100,51 +145,6 @@
       "summary_en": "On New Year?s Eve, President of China Xi Jinping delivered his 2027 New Year message through China Media Group and over the Internet. The following is the full text of the message: Greetings to everyone! As the seasons change, a new year dawns. From here in Beijing, I wish to extend my best wishes to [?]",
       "link": "https://cphpost.dk/2026-12-31/global/president-xi-jinpings-2027-new-year-message/",
       "pubDate": "Thu, 31 Dec 2026 13:19:46 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Nyt?r begynder med v?benhvile mellem Ukraine og Rusland",
-      "title_en": "New Year begins with Ukraine-Russia ceasefire",
-      "summary_da": "En v?benhvile mellem Rusland og Ukraine tr?dte officielt i kraft onsdag aften i anledning af nyt?r. V?benhvilen begyndte klokken 22:01 dansk tid. Den skal sikre 48 timer uden angreb mellem de to lande. Det er den anden af ??i alt tre v?benhviler hen over jul og nyt?r. [?]",
-      "summary_en": "A ceasefire between Russia and Ukraine officially entered into force on Wednesday evening on the occasion of the New Year. The ceasefire began at 22:01 Danish time. It is scheduled to ensure 48 hours without attacks between the two countries. It is the second of a total of three ceasefires over Christmas and New Year. [?]",
-      "link": "https://cphpost.dk/2026-12-31/global/new-year-begins-with-ukraine-russia-ceasefire/",
-      "pubDate": "Thu, 31 Dec 2026 07:24:29 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Over 4.000 migranter savnet eller d?de p? havet i 2026",
-      "title_en": "Over 4,000 migrants missing or dead at sea in 2026",
-      "summary_da": "Mindst 4.400 mennesker er blevet meldt d?de eller savnede siden januar p? seks store migrationsruter til s?s rundt om i verden. Det oplyser FN's flygtningeorganisation UNHCR i en erkl?ring if?lge nyhedsbureauet AFP. Tallet svarer til n?sten 90 mennesker, der d?r eller forsvinder hver uge, oplyser det. Den centrale del [?]",
-      "summary_en": "At least 4,400 people have been reported dead or missing since January on six major migration routes at sea around the world. The UN refugee agency UNHCR states this in a statement, according to the news agency AFP. The number corresponds to nearly 90 people dying or disappearing every week, it states. The central part [?]",
-      "link": "https://cphpost.dk/2026-12-31/global/over-4000-migrants-missing-or-dead-at-sea-in-2026/",
-      "pubDate": "Thu, 31 Dec 2026 07:24:27 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Snapchat indg?r forlig med stater om b?rneafh?ngighed",
-      "title_en": "Snapchat settles with states over child addiction",
-      "summary_da": "Snap ? firmaet bag Snapchat ? har indg?et et forlig med en r?kke amerikanske stater vedr?rende sociale platforme og afh?ngighed blandt b?rn og unge. Det rapporterer nyhedsbureauet Reuters. Staterne h?vder, at Snap designede Snapchat med det form?l at g?re b?rn afh?ngige, og at virksomheden vildledte offentligheden om [?]",
-      "summary_en": "Snap ? the company behind Snapchat ? has reached a settlement with a number of US states regarding social platforms and addiction among children and young people. The news agency Reuters reports. The states claim that Snap designed Snapchat with the purpose of making children addicted, and that the company misled the public about the [?]",
-      "link": "https://cphpost.dk/2026-12-31/global/snapchat-settles-with-states-over-child-addiction/",
-      "pubDate": "Thu, 31 Dec 2026 07:24:24 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Gucci-chef undskylder for at sammenligne kunder med k?er",
-      "title_en": "Gucci exec apologizes for comparing customers to cows",
-      "summary_da": "Luca de Meo, der er administrerende direkt?r for Kering-gruppen, som blandt andet ejer luksusm?rket Gucci, erkender, at han gik over gr?nsen, da han sammenlignede kunder med k?er, der m? have en \"lidelse\". Det siger administrerende direkt?r i en video p? LinkedIn. ? Jeg har altid talt meget direkte, og vi [?]",
-      "summary_en": "Luca de Meo, who is the CEO of the Kering group, which among other things owns the luxury brand Gucci, acknowledges that he crossed the line when he compared customers to cows who must have a ?disorder?. The CEO says this in a video on LinkedIn. ? I have always spoken very directly, and we [?]",
-      "link": "https://cphpost.dk/2026-12-31/global/gucci-exec-apologizes-for-comparing-customers-to-cows/",
-      "pubDate": "Thu, 31 Dec 2026 07:24:20 +0000"
-    },
-    {
-      "source": "The Copenhagen Post",
-      "title_da": "Bag kulisserne p? Kong Frederiks nyt?rstale",
-      "title_en": "Behind the scenes of King Frederik?s New Year?s speech",
-      "summary_da": "N?r Kong Frederik taler til nationen klokken 18:00 i aften, vil han holde en tale, der har v?ret undervejs i m?neder. Men hvor meget af den er egentlig skrevet af kongen selv? For mange danskere er det en v?sentlig del af fejringen den 31. december at se monarkens tv-transmitterede nyt?rstale. [?]",
-      "summary_en": "When King Frederik addresses the nation at 18:00 tonight, he will deliver a speech that has been months in the making. But how much of it is actually written by the king himself? For many people in Denmark, watching the monarch?s televised New Year?s speech is an essential part of the celebrations on 31 December. [?]",
-      "link": "https://cphpost.dk/2026-12-31/news/round-up/behind-the-scenes-of-king-frederiks-new-years-speech/",
-      "pubDate": "Thu, 31 Dec 2026 07:17:25 +0000"
     }
   ]
 }
